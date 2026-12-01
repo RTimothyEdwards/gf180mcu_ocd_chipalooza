@@ -38,6 +38,9 @@ addpath $::env(PDK_ROOT)/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_misc/mag
 addpath $::env(PDK_ROOT)/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_large/mag
 addpath $::env(PDK_ROOT)/gf180mcuD/libs.ref/gf180mcu_ocd_alpha_small/mag
 
+# Add path to custom I/O cells
+addpath custom_io
+
 # Ensure that the padframe layout does not already exist.
 if {[file exists gf180mcu_padframe.mag]} {
     puts stderr "Padframe layout gf180mcu_padframe.mag exists!"
