@@ -55,12 +55,17 @@ set -u
 
 config="config.txt"
 depdir="dependencies"
+iolib="$PDK_ROOT/$PDK/libs.ref/gf180mcu_ocd_io/mag"
 customdir="magic/custom_io"
 
 warn() { echo "$@" >&2; }
 
 if [ ! -f "$config" ] || [ ! -d .git ]; then
     warn "setup_custom.sh: run this from the repository top level."
+    exit 1
+fi
+if [ ! -d "$iolib" ] || [ ! -d .git ]; then
+    warn "setup_custom.sh: $iolib/ does not exist.  Does the PDK have gf180mcu_ocd_io?."
     exit 1
 fi
 
@@ -73,6 +78,7 @@ declare -A PADSLOTS
 padlist=()
 
 while read -r slot pad; do
+    [ -f "$iolib/$pad.mag" ] && continue
     if [ -z "${PADSLOTS[$pad]+x}" ]; then
 	padlist+=("$pad")
 	PADSLOTS[$pad]="$slot"
