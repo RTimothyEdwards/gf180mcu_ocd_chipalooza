@@ -380,7 +380,7 @@ fi
 	echo "if {[lsearch [cellname list allcells] slot_$n] < 0} {"
 	echo "    puts \"ERROR: slot_$n.gds contains no cell named slot_$n\""
 	echo "    lappend missing_slots $n"
-	echo "} selse {"
+	echo "} else {"
 	echo "    load slot_$n"
 	echo "    # Remove GDS_END and set GDS_START to 0 so the cells get prefixed"
 	echo "    property GDS_END \"\""
