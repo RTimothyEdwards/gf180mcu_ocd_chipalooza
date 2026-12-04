@@ -47,13 +47,17 @@
 #    
 #    The "s[x]_an[[y]]" entry has two fields:
 #
-#    A. The "pad type" is one of 6 valid pad types:
+#    A. The "pad type" is one of 10 valid pad types:
 #		gf180mcu_ocd_io__bi_24t
 #		gf180mcu_ocd_io__bi_t
 #		gf180mcu_ocd_io__bi_a
 #		gf180mcu_ocd_io__in_c
 #		gf180mcu_ocd_io__in_s
 #		gf180mcu_ocd_io__asig_5p0
+#		gf180mcu_ocd_io__asig_3p3
+#		gf180mcu_ocd_io__asig_noesd
+#		gf180mcu_ocd_io__asig_5p0_minesd
+#		gf180mcu_ocd_io__asig_3p3_minesd
 #
 #	The default value of each user project pad type is an analog
 #	pad gf180mcu_ocd_io__asig_5p0.
@@ -87,7 +91,7 @@ s14_source:	https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
 s15_source:	https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
 s16_source:	https://github.com/tatzelbrumm/gf180_cm_slot16
 s17_source:	https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
-s18_source:	https://github.com/Vaticori/chipalooza3-ldo-gf180
+s18_source:	https://github.com/victovats/chipalooza3-ldo-gf180
 
 #--------------------------------------------------------------------------------------
 # Project	Branch		Commit
@@ -166,8 +170,8 @@ s14_an[0]:	gf180mcu_ocd_io__asig_5p0		s14_an_0
 s14_an[1]:	gf180mcu_ocd_io__asig_5p0		s14_an_1
 s15_an[0]:	gf180mcu_ocd_io__asig_5p0		s15_an_0
 s15_an[1]:	gf180mcu_ocd_io__asig_5p0		s15_an_1
-s16_an[0]:	gf180_cm_io__asig_in			s16_an_0
-s16_an[1]:	gf180_cm_io__asig_out			s16_an_1
+s16_an[0]:	gf180mcu_ocd_io__asig_5p0		s16_an_0
+s16_an[1]:	gf180mcu_ocd_io__asig_5p0		s16_an_1
 s17_an[0]:	gf180mcu_ocd_io__asig_5p0		s17_an_0
 s17_an[1]:	gf180mcu_ocd_io__asig_5p0		s17_an_1
 s18_an[0]:	gf180mcu_ocd_io__asig_5p0		s18_an_0
