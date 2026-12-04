@@ -81,7 +81,7 @@ s4_source:	https://github.com/jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap
 s5_source:	https://github.com/juansebastian-moya/Chipalooza_2026_INL
 s6_source:	https://github.com/lhrodovalho/gf180mcu_rodovalho_ip__lpopamp
 s7_source:	https://github.com/arjun2000ananth/sar_adc_gf180
-s8_source:	https://github.cm/harrydshill/CMOS_INA_GF180MCU
+s8_source:	https://github.com/harrydshill/CMOS_INA_GF180MCU
 s9_source:	-
 s10_source:	-
 s11_source:	https://github.com/EngGhaith/The-Silent-Owl-GF180MCU-WB-LNA-Chipalooza
