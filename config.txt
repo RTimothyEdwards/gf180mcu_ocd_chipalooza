@@ -76,7 +76,7 @@ project_id: 20261213
 #--------------------------------------------------------------------------------------
 s1_source:	https://github.com/sckzor/CMOS_LNA
 s2_source:	https://github.com/christoph-weiser/gf180mcu_cw_ip_vref
-s3_source:	-
+s3_source:	https://github.com/htfab/hsxo-cpz3
 s4_source:	https://github.com/jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap
 s5_source:	https://github.com/juansebastian-moya/Chipalooza_2026_INL
 s6_source:	https://github.com/lhrodovalho/gf180mcu_rodovalho_ip__lpopamp
