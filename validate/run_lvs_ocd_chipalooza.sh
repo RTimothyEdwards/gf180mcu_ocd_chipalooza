@@ -15,9 +15,7 @@ set circuit1 [readnet spice ../netlist/layout/${PROJECT}.spice]
 # Read in libraries first, followed by all the verilog modules.
 set circuit2 [readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_as_sc_mcu7t3v3/spice/gf180mcu_as_sc_mcu7t3v3.spice]
 
-# Issues in foundry I/O netlist require custom version.
-readnet spice ../netlist/schematic/gf180mcu_ocd_io.spice \$circuit2
-# readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_io/spice/gf180mcu_ocd_io.spice \$circuit2
+readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_io/spice/gf180mcu_ocd_io.spice \$circuit2
 
 # housekeeping_top must be read before the user project since it is a
 # component of the user project.  Source of housekeeping_top is:
@@ -38,11 +36,7 @@ for {set i 1} {\$i <= 18} {incr i} {
     readnet verilog ../verilog/gl/slot\${i}_wrapper_lvs.v \$circuit2
 }
 
-# NOTE: SRAM read from CDL; this has incorrect devices but the layout
-# SRAM has been replaced with an abstract view and so the contents
-# will not be compared.
-
-readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_ip_sram/cdl/gf180mcu_ocd_ip_sram__sram1024x8m8wm1.cdl \$circuit2
+readnet spice ${PDK_ROOT}/${PDK}/libs.ref/gf180mcu_ocd_ip_sram/spice/gf180mcu_ocd_ip_sram__sram1024x8m8wm1.spice \$circuit2
 
 # Read the project padframe
 readnet verilog ../verilog/gl/gf180mcu_padframe.v \$circuit2
@@ -60,13 +54,10 @@ permute "\$circuit2 analog_switch_small" in out
 permute "\$circuit1 analog_switch_med" in out
 permute "\$circuit2 analog_switch_med" in out
 
-# These cells need to be flattened or else pin differences will cause an LVS mismatch
-flatten class "\$circuit1 gf180mcu_SecondaryProtection"
-flatten class "\$circuit2 gf180mcu_SecondaryProtection"
-flatten class "\$circuit1 gf180mcu_ocd_io__vdd"
-flatten class "\$circuit2 gf180mcu_ocd_io__vdd"
-flatten class "\$circuit1 gf180mcu_ocd_io__dvdd"
-flatten class "\$circuit2 gf180mcu_ocd_io__dvdd"
+# Flatten the splitter cell (but why is this necessary?)
+flatten class "\$circuit2 gf180mcu_ocd_io__v3brk5"
+
+# debug on
 
 lvs "\$circuit1 ${PROJECT}" "\$circuit2 ${PROJECT}" \
 ${PDK_ROOT}/${PDK}/libs.tech/netgen/${PDK}_setup.tcl \

@@ -270,7 +270,7 @@ x46 vss3v3_slot11 s11_an[0] net142 vss5v0 net144 vss3v3 ana11[3] ana11[2] ana11[
 + net20[11] net20[10] net20[9] net20[8] net20[7] net20[6] net20[5] net20[4] net20[3] net20[2] net20[1] net20[0] net143[23] net143[22]
 + net143[21] net143[20] net143[19] net143[18] net143[17] net143[16] net143[15] net143[14] net143[13] net143[12] net143[11] net143[10]
 + net143[9] net143[8] net143[7] net143[6] net143[5] net143[4] net143[3] net143[2] net143[1] net143[0] net145 net147 net146 slot11_wrapper
-x51 s10_an[0] s10_an[1] s10_an[2] net7 vss5v0 net72 vss3v3 ana10[3] ana10[2] ana10[1] ana10[0] vbias10 ibias10[0] ibias10[1]
+x51 vss3v3 s10_an[1] s10_an[2] net7 vss5v0 net72 vss3v3 ana10[3] ana10[2] ana10[1] ana10[0] vbias10 ibias10[0] ibias10[1]
 + net13[11] net13[10] net13[9] net13[8] net13[7] net13[6] net13[5] net13[4] net13[3] net13[2] net13[1] net13[0] net12[23] net12[22] net12[21]
 + net12[20] net12[19] net12[18] net12[17] net12[16] net12[15] net12[14] net12[13] net12[12] net12[11] net12[10] net12[9] net12[8] net12[7]
 + net12[6] net12[5] net12[4] net12[3] net12[2] net12[1] net12[0] net139 net141 net140 slot10_wrapper
@@ -510,6 +510,7 @@ XR14 SDO_zero SDO_ie rm2 r_width=0.38e-6 r_length=0.12e-6 m=1
 * noconn vss5v0_slot14_15
 * noconn vss3v3_slot4_5
 * noconn vss3v3_slot6_7
+* noconn s10_an[0]
 .ends
 
 * expanding   symbol:  gf180mcu_ocd_ip__biasgen.sym # of pins=24

@@ -279,6 +279,7 @@ all:
 	make config
 	make padframe
 	make wrappers
+	make symbols
 	make gds-slots
 	make user-id
 	make projects-gds

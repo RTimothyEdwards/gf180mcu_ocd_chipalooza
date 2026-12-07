@@ -52,6 +52,8 @@ the clock and SPI input and
 output pad behavior} 2050 -2480 0 0 0.4 0.4 {}
 T {Ground pins which straddle user projects aren't represented as
 a pin to any specific user project.} 690 6130 0 0 0.4 0.4 {}
+T {Note: s10_an[0] is now located outside the slot boundary
+and so does not appear in the wrapper.} 590 -360 0 0 0.3 0.3 {}
 N 1310 -2310 1380 -2310 {lab=vdd5v0}
 N 1310 -2270 1380 -2270 {lab=vdd3v3}
 N 1310 -2250 1380 -2250 {lab=vss3v3}
@@ -1610,7 +1612,7 @@ N 2740 1350 3130 1350 {lab=#net101}
 N 2740 1330 2740 1350 {lab=#net101}
 N 2310 1330 2740 1330 {lab=#net101}
 N 2840 -300 2940 -300 {lab=s9_an[0:2]}
-N 990 -290 1110 -290 {lab=s10_an[0:2]}
+N 990 -290 1110 -290 {lab=s10_an[1:2]}
 N 1040 500 1110 500 {lab=s11_an[0]}
 N 1030 2070 1110 2070 {lab=s13_an[0:1]}
 N 990 2860 1110 2860 {lab=s14_an[0:1]}
@@ -1979,10 +1981,13 @@ N 2900 470 2940 470 {lab=vss5v0_slot8}
 N 2900 5210 2940 5210 {lab=vss5v0_slot2}
 N 1070 5200 1110 5200 {lab=vss3v3_slot17}
 N 1070 460 1110 460 {lab=vss3v3_slot11}
-N 830 6230 890 6230 {lab=vss3v3_slot12_13}
-N 830 6270 890 6270 {lab=vss3v3_slot12_13}
-N 830 6310 890 6310 {lab=vss3v3_slot12_13}
-N 830 6350 890 6350 {lab=vss3v3_slot12_13}
+N 830 6230 890 6230 {lab=vss5v0_slot12_13}
+N 830 6270 890 6270 {lab=vss5v0_slot14_15}
+N 830 6310 890 6310 {lab=vss3v3_slot4_5}
+N 830 6350 890 6350 {lab=vss3v3_slot6_7}
+N 1100 -330 1110 -330 {lab=vss3v3}
+N 720 -300 750 -300 {lab=s10_an[0:2]}
+N 990 -260 1030 -260 {lab=s10_an[1:2]}
 C {iopin.sym} 1310 -2310 0 1 {name=p1 lab=vdd5v0}
 C {iopin.sym} 1310 -2270 0 1 {name=p3 lab=vdd3v3}
 C {iopin.sym} 1310 -2250 0 1 {name=p4 lab=vss3v3}
@@ -2797,7 +2802,7 @@ C {opin.sym} 1380 -2180 0 0 {name=p804 lab=gpio_out[11:0]}
 C {opin.sym} 1380 -2160 0 0 {name=p805 lab=gpio_oe[11:0]}
 C {opin.sym} 1380 -1940 0 0 {name=p806 lab=analog[3:0]}
 C {lab_pin.sym} 1310 -1940 0 0 {name=p807 sig_type=std_logic lab=analog[3:0]}
-C {iopin.sym} 990 -290 0 1 {name=p811 lab=s10_an[0:2]}
+C {iopin.sym} 720 -300 0 1 {name=p811 lab=s10_an[0:2]}
 C {iopin.sym} 1040 500 0 1 {name=p815 lab=s11_an[0]}
 C {iopin.sym} 1040 1290 0 1 {name=p813 lab=s12_an[0:1]}
 C {iopin.sym} 1030 2070 0 1 {name=p818 lab=s13_an[0:1]}
@@ -3271,3 +3276,8 @@ C {noconn.sym} 890 6230 0 1 {name=l1}
 C {noconn.sym} 890 6270 0 1 {name=l2}
 C {noconn.sym} 890 6310 0 1 {name=l3}
 C {noconn.sym} 890 6350 0 1 {name=l4}
+C {lab_pin.sym} 1100 -330 0 0 {name=p849 sig_type=std_logic lab=vss3v3}
+C {lab_pin.sym} 990 -290 0 0 {name=p850 sig_type=std_logic lab=s10_an[1:2]}
+C {lab_pin.sym} 750 -300 0 1 {name=p852 sig_type=std_logic lab=s10_an[0:2]}
+C {lab_pin.sym} 990 -260 0 0 {name=p854 sig_type=std_logic lab=s10_an[0]}
+C {noconn.sym} 1030 -260 0 1 {name=l5}

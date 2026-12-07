@@ -3062,8 +3062,8 @@ Circuit 1: analog_switch_med                                                 |Ci
 -----------------------------------------------------------------------------|-----------------------------------------------------------------------------
 gf180mcu_as_sc_mcu7t3v3__fillcap_4 (2->1)                                    |gf180mcu_as_sc_mcu7t3v3__fillcap_4 (2->1)                                    
 gf180mcu_as_sc_mcu7t3v3__inv_4 (2)                                           |gf180mcu_as_sc_mcu7t3v3__inv_4 (2)                                           
-pfet_05v0 (39->1)                                                            |pfet_05v0 (39->1)                                                            
 gf180mcu_as_sc_mcu7t3v3__diode_2 (1)                                         |gf180mcu_as_sc_mcu7t3v3__diode_2 (1)                                         
+pfet_05v0 (39->1)                                                            |pfet_05v0 (39->1)                                                            
 nfet_05v0 (39->1)                                                            |nfet_05v0 (39->1)                                                            
 gate_drive_med (1)                                                           |gate_drive_med (1)                                                           
 Number of devices: 7                                                         |Number of devices: 7                                                         
@@ -3203,8 +3203,8 @@ trim[4]                                                                      |tr
 trim[12]                                                                     |trim[12]                                                                     
 trim[15]                                                                     |trim[15]                                                                     
 trim[3]                                                                      |trim[3]                                                                      
-trim[11]                                                                     |trim[11]                                                                     
 trim[10]                                                                     |trim[10]                                                                     
+trim[11]                                                                     |trim[11]                                                                     
 trim[14]                                                                     |trim[14]                                                                     
 trim[13]                                                                     |trim[13]                                                                     
 dvss                                                                         |dvss                                                                         
@@ -3299,8 +3299,8 @@ gf180mcu_as_sc_mcu7t3v3__fillcap_16 (27->1)                                  |gf
 gf180mcu_as_sc_mcu7t3v3__mux2_2 (12)                                         |gf180mcu_as_sc_mcu7t3v3__mux2_2 (12)                                         
 gf180mcu_as_sc_mcu7t3v3__buff_4 (21)                                         |gf180mcu_as_sc_mcu7t3v3__buff_4 (21)                                         
 gf180mcu_as_sc_mcu7t3v3__fillcap_4 (44->1)                                   |gf180mcu_as_sc_mcu7t3v3__fillcap_4 (44->1)                                   
-gf180mcu_as_sc_mcu7t3v3__dlxtp_2 (24)                                        |gf180mcu_as_sc_mcu7t3v3__dlxtp_2 (24)                                        
 gf180mcu_as_sc_mcu7t3v3__diode_2 (82)                                        |gf180mcu_as_sc_mcu7t3v3__diode_2 (82)                                        
+gf180mcu_as_sc_mcu7t3v3__dlxtp_2 (24)                                        |gf180mcu_as_sc_mcu7t3v3__dlxtp_2 (24)                                        
 gf180mcu_as_sc_mcu7t3v3__and2_2 (12)                                         |gf180mcu_as_sc_mcu7t3v3__and2_2 (12)                                         
 gf180mcu_as_sc_mcu7t3v3__clkbuff_4 (1)                                       |gf180mcu_as_sc_mcu7t3v3__clkbuff_4 (1)                                       
 gf180mcu_as_sc_mcu7t3v3__and3_2 (1)                                          |gf180mcu_as_sc_mcu7t3v3__and3_2 (1)                                          
@@ -3433,9 +3433,6 @@ dig_in[20]                                                                   |di
 dig_in[15]                                                                   |dig_in[15]                                                                   
 dig_in[19]                                                                   |dig_in[19]                                                                   
 dig_in[22]                                                                   |dig_in[22]                                                                   
-dig_in[4]                                                                    |dig_in[4]                                                                    
-dig_in[5]                                                                    |dig_in[5]                                                                    
-dig_in[3]                                                                    |dig_in[3]                                                                    
 dig_in[17]                                                                   |dig_in[17]                                                                   
 dig_in[10]                                                                   |dig_in[10]                                                                   
 dig_in[7]                                                                    |dig_in[7]                                                                    
@@ -3446,6 +3443,9 @@ dig_in[13]                                                                   |di
 dig_in[12]                                                                   |dig_in[12]                                                                   
 dig_in[8]                                                                    |dig_in[8]                                                                    
 dig_in[9]                                                                    |dig_in[9]                                                                    
+dig_in[4]                                                                    |dig_in[4]                                                                    
+dig_in[5]                                                                    |dig_in[5]                                                                    
+dig_in[3]                                                                    |dig_in[3]                                                                    
 vddd                                                                         |vddd                                                                         
 vssd                                                                         |vssd                                                                         
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -6158,45 +6158,45 @@ Netlists match with 4 symmetries.
 Subcircuit pins:
 Circuit 1: user_id_programming                                               |Circuit 2: user_id_programming                                               
 -----------------------------------------------------------------------------|-----------------------------------------------------------------------------
-mask_rev[25]                                                                 |mask_rev[25]                                                                 
-mask_rev[28]                                                                 |mask_rev[28]                                                                 
-mask_rev[13]                                                                 |mask_rev[13]                                                                 
-mask_rev[16]                                                                 |mask_rev[16]                                                                 
-mask_rev[0]                                                                  |mask_rev[0]                                                                  
-mask_rev[2]                                                                  |mask_rev[2]                                                                  
-mask_rev[19]                                                                 |mask_rev[19]                                                                 
-mask_rev[5]                                                                  |mask_rev[5]                                                                  
-mask_rev[20]                                                                 |mask_rev[20]                                                                 
 mask_rev[21]                                                                 |mask_rev[21]                                                                 
+mask_rev[29]                                                                 |mask_rev[29]                                                                 
+mask_rev[12]                                                                 |mask_rev[12]                                                                 
+mask_rev[0]                                                                  |mask_rev[0]                                                                  
+mask_rev[17]                                                                 |mask_rev[17]                                                                 
+mask_rev[1]                                                                  |mask_rev[1]                                                                  
+mask_rev[18]                                                                 |mask_rev[18]                                                                 
+mask_rev[4]                                                                  |mask_rev[4]                                                                  
+mask_rev[9]                                                                  |mask_rev[9]                                                                  
+mask_rev[20]                                                                 |mask_rev[20]                                                                 
 mask_rev[22]                                                                 |mask_rev[22]                                                                 
 mask_rev[23]                                                                 |mask_rev[23]                                                                 
 mask_rev[24]                                                                 |mask_rev[24]                                                                 
+mask_rev[25]                                                                 |mask_rev[25]                                                                 
 mask_rev[26]                                                                 |mask_rev[26]                                                                 
 mask_rev[27]                                                                 |mask_rev[27]                                                                 
-mask_rev[29]                                                                 |mask_rev[29]                                                                 
-mask_rev[1]                                                                  |mask_rev[1]                                                                  
+mask_rev[28]                                                                 |mask_rev[28]                                                                 
+mask_rev[2]                                                                  |mask_rev[2]                                                                  
 mask_rev[3]                                                                  |mask_rev[3]                                                                  
-mask_rev[4]                                                                  |mask_rev[4]                                                                  
+mask_rev[5]                                                                  |mask_rev[5]                                                                  
 mask_rev[6]                                                                  |mask_rev[6]                                                                  
 mask_rev[7]                                                                  |mask_rev[7]                                                                  
 mask_rev[10]                                                                 |mask_rev[10]                                                                 
 mask_rev[8]                                                                  |mask_rev[8]                                                                  
-mask_rev[9]                                                                  |mask_rev[9]                                                                  
 mask_rev[11]                                                                 |mask_rev[11]                                                                 
-mask_rev[12]                                                                 |mask_rev[12]                                                                 
+mask_rev[13]                                                                 |mask_rev[13]                                                                 
 mask_rev[30]                                                                 |mask_rev[30]                                                                 
 mask_rev[14]                                                                 |mask_rev[14]                                                                 
 mask_rev[31]                                                                 |mask_rev[31]                                                                 
 mask_rev[15]                                                                 |mask_rev[15]                                                                 
-mask_rev[17]                                                                 |mask_rev[17]                                                                 
-mask_rev[18]                                                                 |mask_rev[18]                                                                 
+mask_rev[16]                                                                 |mask_rev[16]                                                                 
+mask_rev[19]                                                                 |mask_rev[19]                                                                 
 VDD                                                                          |VDD                                                                          
 VSS                                                                          |VSS                                                                          
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes user_id_programming and user_id_programming are equivalent.
 
-Cell slot10_wrapper (0) disconnected node: s10_an[0]
+Cell slot10_wrapper (0) disconnected node: vss3v3
 Cell slot10_wrapper (0) disconnected node: s10_an[1]
 Cell slot10_wrapper (0) disconnected node: s10_an[2]
 Cell slot10_wrapper (0) disconnected node: vdd_3v3
@@ -6253,7 +6253,6 @@ Cell slot10_wrapper (0) disconnected node: clk
 Subcircuit pins:
 Circuit 1: slot10_wrapper                                                    |Circuit 2: slot10_wrapper                                                    
 -----------------------------------------------------------------------------|-----------------------------------------------------------------------------
-s10_an[0]                                                                    |s10_an[0]                                                                    
 s10_an[1]                                                                    |s10_an[1]                                                                    
 s10_an[2]                                                                    |s10_an[2]                                                                    
 vdd_3v3                                                                      |vdd_3v3                                                                      
@@ -6306,8 +6305,10 @@ dig_in[23]                                                                   |di
 reset                                                                        |reset                                                                        
 enable                                                                       |enable                                                                       
 clk                                                                          |clk                                                                          
+(no matching pin)                                                            |s10_an[0]                                                                    
+vss3v3                                                                       |(no matching pin)                                                            
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
-Cell pin lists are equivalent.
+Cell pin lists for slot10_wrapper and slot10_wrapper altered to match.
 Device classes slot10_wrapper and slot10_wrapper are equivalent.
 
 Cell slot14_wrapper (0) disconnected node: s14_an[0]
@@ -7209,8 +7210,8 @@ Net: dvss                                                                    |Ne
   bias_generator_be0p/dvss = 3                                               |  bias_generator_be0p/dvss = 3                                               
   bias_generator_ben1um/dvss = 3                                             |  bias_generator_ben1um/dvss = 3                                             
   bias_generator_ben250nm/dvss = 1                                           |  bias_generator_ben250nm/dvss = 1                                           
-  bias_generator_ben1um/bias_nstack_3/shld3 = 3                              |                                                                             
   bias_generator_ben1um/avss = 3                                             |                                                                             
+  bias_generator_ben1um/bias_nstack_3/shld3 = 3                              |                                                                             
   bias_amp_large/avss = 1                                                    |                                                                             
   bias_generator_be0p/avss = 3                                               |                                                                             
   bias_nstack/ena = 7                                                        |                                                                             
@@ -7967,6 +7968,7 @@ Flattening unmatched subcell project_control_area in circuit chipalooza_frame (0
 Cell chipalooza_frame (0) disconnected node: vss5v0
 Cell chipalooza_frame (0) disconnected node: vss3v3
 Cell chipalooza_frame (0) disconnected node: vss3v3_uq1
+Cell chipalooza_frame (0) disconnected node: vss3v3_uq3
 Cell chipalooza_frame (0) disconnected node: vss5v0_uq1
 Cell chipalooza_frame (1) disconnected node: vss5v0_slot12_13
 Cell chipalooza_frame (1) disconnected node: vss5v0_slot14_15
@@ -7978,6 +7980,7 @@ Making another compare attempt.
 Cell chipalooza_frame (0) disconnected node: vss5v0
 Cell chipalooza_frame (0) disconnected node: vss3v3
 Cell chipalooza_frame (0) disconnected node: vss3v3_uq1
+Cell chipalooza_frame (0) disconnected node: vss3v3_uq3
 Cell chipalooza_frame (0) disconnected node: vss5v0_uq1
 Cell chipalooza_frame (1) disconnected node: vss5v0_slot12_13
 Cell chipalooza_frame (1) disconnected node: vss5v0_slot14_15
@@ -8036,7 +8039,7 @@ slot12_wrapper (1)                                                           |sl
 housekeeping_top (1)                                                         |housekeeping_top (1)                                                         
 rm2 (13)                                                                     |rm2 (13)                                                                     
 Number of devices: 319                                                       |Number of devices: 319                                                       
-Number of nets: 1637                                                         |Number of nets: 1637                                                         
+Number of nets: 1638                                                         |Number of nets: 1638                                                         
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Resolving symmetries by property value.
 Resolving symmetries by pin name.
@@ -8054,7 +8057,7 @@ analog[1]                                                                    |an
 analog[0]                                                                    |analog[0]                                                                    
 vdd5v0                                                                       |vdd5v0                                                                       
 vdd3v3                                                                       |vdd3v3                                                                       
-vss3v3_uq3                                                                   |vss5v0 **Mismatch**                                                          
+vss5v0_uq4                                                                   |vss5v0 **Mismatch**                                                          
 SDI_zero                                                                     |SDI_zero                                                                     
 clk_zero                                                                     |clk_zero                                                                     
 SCK_zero                                                                     |SCK_zero                                                                     
@@ -8177,7 +8180,6 @@ s12_an[0]                                                                    |s1
 s12_an[1]                                                                    |s12_an[1]                                                                    
 vss3v3_uq2                                                                   |vss3v3_slot11 **Mismatch**                                                   
 s11_an[0]                                                                    |s11_an[0]                                                                    
-s10_an[0]                                                                    |s10_an[0]                                                                    
 s10_an[1]                                                                    |s10_an[1]                                                                    
 s10_an[2]                                                                    |s10_an[2]                                                                    
 s1_an[0]                                                                     |s1_an[0]                                                                     
@@ -8215,7 +8217,8 @@ SDO_slew                                                                     |SD
 SDO_pulldown                                                                 |SDO_pulldown                                                                 
 SDO_schmitt                                                                  |SDO_schmitt                                                                  
 SDO_ie                                                                       |SDO_ie                                                                       
-(no pin, node is vss3v3_uq3)                                                 |vss3v3                                                                       
+(no pin, node is vss5v0_uq4)                                                 |vss3v3                                                                       
+(no pin, node is dummy_1565)                                                 |s10_an[0]                                                                    
 (no matching pin)                                                            |vss5v0_slot12_13                                                             
 (no matching pin)                                                            |vss5v0_slot14_15                                                             
 (no matching pin)                                                            |vss3v3_slot4_5                                                               
@@ -8223,9 +8226,15 @@ SDO_ie                                                                       |SD
 vss5v0                                                                       |(no matching pin)                                                            
 vss3v3                                                                       |(no matching pin)                                                            
 vss3v3_uq1                                                                   |(no matching pin)                                                            
+vss3v3_uq3                                                                   |(no matching pin)                                                            
 vss5v0_uq1                                                                   |(no matching pin)                                                            
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Cell pin lists for chipalooza_frame and chipalooza_frame altered to match.
 Device classes chipalooza_frame and chipalooza_frame are equivalent.
 
-Final result: Top level cell failed pin matching.
+Final result: Subcell(s) failed matching.
+Top level cell failed pin matching.
+
+The following subcells failed to match:
+ slot10_wrapper(0)
+ slot10_wrapper(1)

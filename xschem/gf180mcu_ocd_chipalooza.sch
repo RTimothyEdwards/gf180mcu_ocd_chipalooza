@@ -53,7 +53,7 @@ N -490 -660 -450 -660 {lab=sdo_ena}
 N -490 -640 -450 -640 {lab=sdo_out}
 N -490 -600 -450 -600 {lab=s10_an[0:2]}
 N -490 -540 -450 -540 {lab=s8_an[0]}
-N -490 -360 -450 -360 {lab=s15_an[0]}
+N -490 -360 -450 -360 {lab=s15_an[0:1]}
 N -490 -520 -450 -520 {lab=s11_an[0]}
 N -490 -500 -450 -500 {lab=s7_an[0:1]}
 N -490 -480 -450 -480 {lab=s12_an[0:1]}
@@ -94,8 +94,8 @@ N -870 -1120 -790 -1120 {lab=SCK_zero}
 N -870 -1140 -790 -1140 {lab=SDI_zero}
 N -870 -1160 -790 -1160 {lab=clk_zero}
 N -870 -1180 -790 -1180 {lab=SDO_zero}
-N -490 -880 -450 -880 {lab=CSB_pulldown}
-N -490 -920 -450 -920 {lab=CSB_pullup}
+N -490 -880 -450 -880 {lab=CSB_pullup}
+N -490 -920 -450 -920 {lab=#net5}
 N -490 -980 -450 -980 {lab=SCK_pulldown}
 N -490 -1000 -450 -1000 {lab=SCK_pullup}
 N -490 -1020 -450 -1020 {lab=SDI_pulldown}
@@ -119,16 +119,16 @@ N -60 -900 -20 -900 {lab=SDI_pullup}
 N -60 -920 -20 -920 {lab=SDI_pulldown}
 N -60 -940 -20 -940 {lab=CSB_pullup}
 N -60 -960 -20 -960 {lab=CSB_pulldown}
-N 250 -180 290 -180 {lab=#net5}
+N 250 -180 290 -180 {lab=#net6}
 N 250 -200 290 -200 {lab=CSB_in}
 N 250 -220 290 -220 {lab=CSB_zero}
 N 250 -240 290 -240 {lab=CSB_one}
 N 250 -260 290 -260 {lab=SCK_in}
 N 250 -280 290 -280 {lab=SCK_zero}
-N 250 -300 290 -300 {lab=#net6}
+N 250 -300 290 -300 {lab=#net7}
 N 250 -320 290 -320 {lab=clk_in}
 N 250 -340 290 -340 {lab=clk_zero}
-N 250 -360 290 -360 {lab=#net7}
+N 250 -360 290 -360 {lab=#net8}
 N -60 -1020 -20 -1020 {lab=clk_pullup}
 N -60 -1040 -20 -1040 {lab=clk_pulldown}
 N -60 -1000 -20 -1000 {lab=SCK_pulldown}
@@ -137,8 +137,8 @@ N -490 -220 -450 -220 {lab=s1_an[0:1]}
 N -490 -200 -450 -200 {lab=s18_an[0:1]}
 N -490 -580 -450 -580 {lab=vss3v3}
 N -490 -560 -450 -560 {lab=vss5v0}
-N -490 -180 -450 -180 {lab=#net8}
-N -490 -160 -450 -160 {lab=#net9}
+N -490 -180 -450 -180 {lab=vss5v0}
+N -490 -160 -450 -160 {lab=vss5v0}
 N -490 -140 -450 -140 {lab=vss3v3}
 N -490 -120 -450 -120 {lab=vss3v3}
 C {gf180mcu_padframe.sym} 0 0 0 0 {name=x1}
@@ -193,7 +193,7 @@ C {lab_pin.sym} -450 -260 0 1 {name=p87 sig_type=std_logic lab=s2_an[0:1]}
 C {lab_pin.sym} -450 -240 0 1 {name=p88 sig_type=std_logic lab=s17_an[0:1]}
 C {lab_pin.sym} -450 -220 0 1 {name=p89 sig_type=std_logic lab=s1_an[0:1]}
 C {lab_pin.sym} -450 -200 0 1 {name=p90 sig_type=std_logic lab=s18_an[0:1]}
-C {lab_pin.sym} -450 -360 0 1 {name=p91 sig_type=std_logic lab=s15_an[0]}
+C {lab_pin.sym} -450 -360 0 1 {name=p91 sig_type=std_logic lab=s15_an[0:1]}
 C {lab_pin.sym} -450 -380 0 1 {name=p92 sig_type=std_logic lab=s4_an[0:1]}
 C {lab_pin.sym} -450 -520 0 1 {name=p93 sig_type=std_logic lab=s11_an[0]}
 C {lab_pin.sym} -450 -540 0 1 {name=p94 sig_type=std_logic lab=s8_an[0]}
@@ -231,8 +231,8 @@ C {lab_pin.sym} -870 -1120 0 0 {name=p115 sig_type=std_logic lab=SCK_zero}
 C {lab_pin.sym} -870 -1140 0 0 {name=p116 sig_type=std_logic lab=SDI_zero}
 C {lab_pin.sym} -870 -1160 0 0 {name=p117 sig_type=std_logic lab=clk_zero}
 C {lab_pin.sym} -870 -1180 0 0 {name=p118 sig_type=std_logic lab=SDO_zero}
-C {lab_pin.sym} -450 -880 0 1 {name=p119 sig_type=std_logic lab=CSB_pulldown}
-C {lab_pin.sym} -450 -920 0 1 {name=p120 sig_type=std_logic lab=CSB_pullup}
+C {lab_pin.sym} -450 -920 0 1 {name=p119 sig_type=std_logic lab=CSB_pulldown}
+C {lab_pin.sym} -450 -880 0 1 {name=p120 sig_type=std_logic lab=CSB_pullup}
 C {lab_pin.sym} -450 -980 0 1 {name=p121 sig_type=std_logic lab=SCK_pulldown}
 C {lab_pin.sym} -450 -1000 0 1 {name=p122 sig_type=std_logic lab=SCK_pullup}
 C {lab_pin.sym} -450 -1020 0 1 {name=p123 sig_type=std_logic lab=SDI_pulldown}

@@ -314,7 +314,7 @@ proc place_spacers_right {idx {extra 0}} {
     }
     set letter [format %c [expr $i + 97]]
     if {$extra == "s"} {
-	place_pad_right spacer_${idx}${letter}	gf180mcu_ocd_io__brk5
+	place_pad_right spacer_${idx}${letter}	gf180mcu_ocd_io__v3brk5
 	set extra 0
     } else {
 	place_pad_right spacer_${idx}${letter}	gf180mcu_ocd_io__fill5
@@ -353,7 +353,7 @@ proc place_spacers_left {idx {extra 0}} {
     }
     set letter [format %c [expr $i + 97]]
     if {$extra == "s"} {
-	place_pad_left spacer_${idx}${letter}	gf180mcu_ocd_io__brk5
+	place_pad_left spacer_${idx}${letter}	gf180mcu_ocd_io__v3brk5
 	set extra 0
     } else {
 	place_pad_left spacer_${idx}${letter}	gf180mcu_ocd_io__fill5
@@ -1076,8 +1076,8 @@ label_power_pad_right pad_vss5v0_1 vss5v0
 # Top power pads
 
 label_power_pad_top pad_vdd3v3_2 vdd3v3
-label_power_pad_top pad_vss5v0_2 vdd5v0
-label_power_pad_top pad_vss5v0_3 vdd5v0
+label_power_pad_top pad_vss5v0_2 vss5v0
+label_power_pad_top pad_vss5v0_3 vss5v0
 label_power_pad_top pad_vdd5v0_1 vdd5v0
 label_power_pad_top pad_vdd5v0_2 vdd5v0
 label_power_pad_top pad_vss3v3_2 vss3v3

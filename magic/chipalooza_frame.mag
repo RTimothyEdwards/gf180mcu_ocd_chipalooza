@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796161890
+timestamp 1796252482
 << metal1 >>
 rect 375250 199282 376551 199309
 rect 375250 198896 375277 199282
@@ -128,12 +128,7 @@ rect 102722 943801 104772 944049
 rect 105428 943801 107478 944049
 rect 107798 943801 109848 944049
 rect 110428 943801 112328 944049
-rect 138272 943801 140172 944049
-rect 140752 943801 142802 944049
-rect 143122 943801 145172 944049
-rect 145828 943801 147878 944049
-rect 148198 943801 150248 944049
-rect 150828 943801 152728 944049
+rect 141068 943201 149932 944001
 rect 178672 943801 180572 944049
 rect 181152 943801 183202 944049
 rect 183522 943801 185572 944049
@@ -1862,7 +1857,6 @@ rect 418118 923048 418139 923161
 rect 416761 923031 418139 923048
 rect 70000 910469 70800 919333
 rect 705200 910469 706000 919333
-rect 70000 876469 70800 885333
 rect 705200 876469 706000 885333
 rect 70000 842469 70800 851333
 rect 705200 842469 706000 851333
@@ -4850,7 +4844,7 @@ timestamp 1793541270
 transform 0 1 397662 -1 0 211031
 box 11796 233 21182 3104
 use chipalooza_frame_wrapper  chipalooza_frame_wrapper_0
-timestamp 1795032531
+timestamp 1796252482
 transform 1 0 0 0 1 1
 box 69952 69952 706048 944048
 use gf180mcu_ocd_ip__bandgap  gf180mcu_ocd_ip__bandgap_0 ../dependencies/gf180mcu_ocd_ip__biasgen/magic
@@ -4964,75 +4958,75 @@ timestamp 1796161890
 transform -1 0 639536 0 1 227193
 box -65606 696879 188417 697341
 use slot1_wrapper  slot1_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 180730
 box 0 0 254850 82542
 use slot2_wrapper  slot2_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 263330
 box 0 0 254850 82542
 use slot3_wrapper  slot3_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 345930
 box 0 0 254850 82542
 use slot4_wrapper  slot4_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 428530
 box 0 0 254850 82542
 use slot5_wrapper  slot5_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 511130
 box 0 0 254850 82542
 use slot6_wrapper  slot6_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 593730
 box 0 0 254850 82542
 use slot7_wrapper  slot7_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 676330
 box 0 0 254850 82542
 use slot8_wrapper  slot8_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 758930
 box 0 0 254850 82542
 use slot9_wrapper  slot9_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 451194 0 1 841530
 box 0 0 254850 82542
 use slot10_wrapper  slot10_wrapper_0
-timestamp 1796161412
+timestamp 1796252329
 transform 1 0 69952 0 1 841530
 box 0 0 254850 82542
 use slot11_wrapper  slot11_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 69952 0 1 758930
 box 0 0 254850 82542
 use slot12_wrapper  slot12_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 69952 0 1 676330
 box 0 0 254850 82542
 use slot13_wrapper  slot13_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 69952 0 1 593730
 box 0 0 254850 82542
 use slot14_wrapper  slot14_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 69952 0 1 511130
 box 0 0 254850 82542
 use slot15_wrapper  slot15_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 69952 0 1 428530
 box 0 0 254850 82542
 use slot16_wrapper  slot16_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 69952 0 1 345930
 box 0 0 254850 82542
 use slot17_wrapper  slot17_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 69952 0 1 263330
 box 0 0 254850 82542
 use slot18_wrapper  slot18_wrapper_0
-timestamp 1795032415
+timestamp 1796251385
 transform 1 0 69952 0 1 180730
 box 0 0 254850 82542
 use user_id_programming  user_id_programming_0
@@ -5314,10 +5308,6 @@ flabel metal3 705200 876469 705600 885333 0 FreeSans 3200 90 0 0 s9_an[1]
 port 35 nsew
 flabel metal3 705200 910469 705600 919333 0 FreeSans 3200 90 0 0 s9_an[2]
 port 36 nsew
-flabel metal3 70200 910469 70600 919333 0 FreeSans 3200 90 0 0 s10_an[0]
-port 45 nsew
-flabel metal3 70200 876469 70600 885333 0 FreeSans 3200 90 0 0 s10_an[1]
-port 46 nsew
 flabel metal3 70200 842469 70600 851333 0 FreeSans 3200 90 0 0 s10_an[2]
 port 47 nsew
 flabel metal3 70200 774469 70600 783333 0 FreeSans 3200 90 0 0 s11_an[0]
@@ -5406,4 +5396,8 @@ flabel metal4 259472 943201 273928 943801 0 FreeSans 4800 0 0 0 vss5v0
 port 15 nsew
 flabel metal4 97872 943201 112328 943801 0 FreeSans 4800 0 0 0 vss3v3
 port 15 nsew
+flabel metal3 70200 910469 70600 919333 0 FreeSans 3200 90 0 0 s10_an[1]
+port 45 nsew
+flabel metal2 141068 943201 149932 943601 0 FreeSans 3200 0 0 0 s10_an[0]
+port 45 nsew
 << end >>

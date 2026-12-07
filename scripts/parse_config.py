@@ -367,7 +367,9 @@ with open(tcl_in_file, 'r') as ifile:
                 spaces = smatch.group(1)
                 # The slot index dictates what side of the chip the pad is on
                 slot_num = int(pad_slot_idx)
-                if slot_num >= 0 and slot_num <= 9:
+                if slot_num == 10 and pad_pin_idx == '0':
+                    side = 'top'
+                elif slot_num >= 0 and slot_num <= 9:
                     side = 'right'
                 else:
                     side = 'left'
@@ -424,7 +426,9 @@ with open(tcl_in_file, 'r') as ifile:
                 signal_name = padrec[1]
                 if '__in_' in pad_type or '__bi_' in pad_type:
                     slot_num = int(pad_slot_idx)
-                    if slot_num >= 0 and slot_num <= 9:
+                    if slot_num == 10 and pad_pin_idx == '0':
+                        side = 'top'
+                    elif slot_num >= 0 and slot_num <= 9:
                         side = 'right'
                     else:
                         side = 'left'
@@ -442,7 +446,9 @@ with open(tcl_in_file, 'r') as ifile:
                 signal_name = padrec[1]
                 if '__in_' in pad_type or '__bi_' in pad_type:
                     slot_num = int(pad_slot_idx)
-                    if slot_num >= 0 and slot_num <= 9:
+                    if slot_num == 10 and pad_pin_idx == '0':
+                        side = 'top'
+                    elif slot_num >= 0 and slot_num <= 9:
                         side = 'right'
                     else:
                         side = 'left'
