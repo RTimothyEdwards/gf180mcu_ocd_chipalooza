@@ -29,7 +29,9 @@
 `include "copyright_block.v"
 `include "user_id_textblock.v"
 `include "open_source.v"
+`include "contstant_block.v"
 `include "gf180mcu_ocd_io__v3brk5.v"
+`include "gf180mcu_ocd_io__fill10x.v"
 
 /* ROM program for project ID */
 `include "user_id_programming.v"

@@ -6,6 +6,8 @@ S {}
 E {}
 T {Chipalooza GF harness chip top level
 Padframe + core} -753.1365441411585 -1670 0 0 0.4 0.4 {}
+T {Ground domains are not separate and the netlist
+pin takes the name of the 5V domain ground.} -680 -60 0 0 0.3 0.3 {}
 N -870 -1060 -790 -1060 {lab=gpio_in[11:0]}
 N -870 -1040 -790 -1040 {lab=CSB_in}
 N -870 -1020 -790 -1020 {lab=SDI_in}
@@ -95,7 +97,7 @@ N -870 -1140 -790 -1140 {lab=SDI_zero}
 N -870 -1160 -790 -1160 {lab=clk_zero}
 N -870 -1180 -790 -1180 {lab=SDO_zero}
 N -490 -880 -450 -880 {lab=CSB_pullup}
-N -490 -920 -450 -920 {lab=#net5}
+N -490 -920 -450 -920 {lab=CSB_pulldown}
 N -490 -980 -450 -980 {lab=SCK_pulldown}
 N -490 -1000 -450 -1000 {lab=SCK_pullup}
 N -490 -1020 -450 -1020 {lab=SDI_pulldown}
@@ -119,16 +121,16 @@ N -60 -900 -20 -900 {lab=SDI_pullup}
 N -60 -920 -20 -920 {lab=SDI_pulldown}
 N -60 -940 -20 -940 {lab=CSB_pullup}
 N -60 -960 -20 -960 {lab=CSB_pulldown}
-N 250 -180 290 -180 {lab=#net6}
+N 250 -180 290 -180 {lab=#net5}
 N 250 -200 290 -200 {lab=CSB_in}
 N 250 -220 290 -220 {lab=CSB_zero}
 N 250 -240 290 -240 {lab=CSB_one}
 N 250 -260 290 -260 {lab=SCK_in}
 N 250 -280 290 -280 {lab=SCK_zero}
-N 250 -300 290 -300 {lab=#net7}
+N 250 -300 290 -300 {lab=#net6}
 N 250 -320 290 -320 {lab=clk_in}
 N 250 -340 290 -340 {lab=clk_zero}
-N 250 -360 290 -360 {lab=#net8}
+N 250 -360 290 -360 {lab=#net7}
 N -60 -1020 -20 -1020 {lab=clk_pullup}
 N -60 -1040 -20 -1040 {lab=clk_pulldown}
 N -60 -1000 -20 -1000 {lab=SCK_pulldown}
@@ -141,6 +143,8 @@ N -490 -180 -450 -180 {lab=vss5v0}
 N -490 -160 -450 -160 {lab=vss5v0}
 N -490 -140 -450 -140 {lab=vss3v3}
 N -490 -120 -450 -120 {lab=vss3v3}
+N -560 10 -530 10 {lab=vss5v0}
+N -470 10 -440 10 {lab=vss3v3}
 C {gf180mcu_padframe.sym} 0 0 0 0 {name=x1}
 C {chipalooza_frame.sym} -640 -650 0 0 {name=x2}
 C {lab_pin.sym} -870 -1060 0 0 {name=p6 sig_type=std_logic lab=gpio_in[11:0]}
@@ -150,10 +154,8 @@ C {lab_pin.sym} -450 -820 0 1 {name=p14 sig_type=std_logic lab=gpio_out[11:0]}
 C {lab_pin.sym} -450 -800 0 1 {name=p15 sig_type=std_logic lab=gpio_oe[11:0]}
 C {iopin.sym} -60 -140 0 1 {name=p16 lab=analog[3:0]}
 C {iopin.sym} -60 -120 0 1 {name=p18 lab=gpio[11:0]}
-C {iopin.sym} -60 -60 0 1 {name=p17 lab=vdd5v0}
-C {iopin.sym} -60 -80 0 1 {name=p19 lab=vss5v0}
+C {iopin.sym} -560 10 0 1 {name=p17 lab=vss5v0}
 C {iopin.sym} -60 -20 0 1 {name=p20 lab=vdd3v3}
-C {iopin.sym} -60 -40 0 1 {name=p21 lab=vss3v3}
 C {iopin.sym} -60 -100 0 1 {name=p22 lab=vddd}
 C {ipin.sym} -60 -180 0 0 {name=p23 lab=SDI}
 C {ipin.sym} -60 -220 0 0 {name=p24 lab=SCK}
@@ -278,3 +280,12 @@ C {lab_pin.sym} -450 -140 0 1 {name=p60 sig_type=std_logic lab=vss3v3}
 C {lab_pin.sym} -450 -120 0 1 {name=p61 sig_type=std_logic lab=vss3v3}
 C {lab_pin.sym} -450 -180 0 1 {name=p58 sig_type=std_logic lab=vss5v0}
 C {lab_pin.sym} -450 -160 0 1 {name=p59 sig_type=std_logic lab=vss5v0}
+C {res.sym} -500 10 1 0 {name=R1
+value=0
+footprint=1206
+device=resistor
+m=1}
+C {iopin.sym} -60 -60 0 1 {name=p19 lab=vdd5v0}
+C {lab_pin.sym} -60 -80 0 0 {name=p21 sig_type=std_logic lab=vss5v0}
+C {lab_pin.sym} -60 -40 0 0 {name=p62 sig_type=std_logic lab=vss3v3}
+C {lab_pin.sym} -440 10 0 1 {name=p63 sig_type=std_logic lab=vss3v3}

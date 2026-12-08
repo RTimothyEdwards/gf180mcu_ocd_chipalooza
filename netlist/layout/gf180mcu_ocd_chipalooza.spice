@@ -60453,9 +60453,9 @@ X12 clk_zero clk_pulldown rm2 r_width=0.38u r_length=0.12u
 + gpio[4] gpio[5] gpio[6] gpio[7] vdd5v0 vdd3v3 s1_an[0] s1_an[1] s2_an[0] s2_an[1]
 + s3_an[0] s3_an[1] s4_an[0] s4_an[1] s5_an[0] s5_an[1] s6_an[0] s6_an[1] s7_an[0]
 + s7_an[1] s8_an[0] s9_an[0] s9_an[1] s9_an[2] gpio[8] gpio[9] gpio[10] gpio[11] analog[0]
-+ analog[1] analog[2] analog[3] s10_an[0] s10_an[2] s11_an[0] s12_an[0] s12_an[1]
-+ s13_an[0] s13_an[1] s14_an[0] s14_an[1] s15_an[1] s15_an[0] s16_an[0] s16_an[1]
-+ s17_an[0] s17_an[1] s18_an[0] s18_an[1] vss5v0 vdd5v0_uq2
++ analog[1] analog[2] analog[3] s10_an[0] s10_an[1] s10_an[2] s11_an[0] s12_an[0]
++ s12_an[1] s13_an[0] s13_an[1] s14_an[0] s14_an[1] s15_an[1] s15_an[0] s16_an[0]
++ s16_an[1] s17_an[0] s17_an[1] s18_an[0] s18_an[1] vss5v0
 Xgf180mcu_padframe_0 CSB SCK clk gpio[4] s7_an[0] s9_an[1] s9_an[2] gpio[11] gf180mcu_padframe_0/SDO_out
 + gf180mcu_padframe_0/SDO_oe gf180mcu_padframe_0/SDO_ie gf180mcu_padframe_0/SDO_slew
 + gf180mcu_padframe_0/SDI_in gf180mcu_padframe_0/SDI_pulldown gf180mcu_padframe_0/CSB_pullup
@@ -60502,20 +60502,20 @@ Xgf180mcu_padframe_0 CSB SCK clk gpio[4] s7_an[0] s9_an[1] s9_an[2] gpio[11] gf1
 + gf180mcu_padframe_0/gpio_8_schmitt gpio[5] gf180mcu_padframe_0/gpio_3_pullup gf180mcu_padframe_0/gpio_1_slew
 + s3_an[0] SDI gf180mcu_padframe_0/gpio_0_pullup gpio[3] gf180mcu_padframe_0/gpio_9_zero
 + gf180mcu_padframe_0/gpio_2_schmitt gf180mcu_padframe_0/gpio_11_slew gf180mcu_padframe_0/gpio_10_pullup
-+ s7_an[1] gf180mcu_padframe_0/gpio_8_out s10_an[0] s5_an[1] gf180mcu_padframe_0/gpio_11_oe
++ s7_an[1] gf180mcu_padframe_0/gpio_8_out s10_an[1] s5_an[1] gf180mcu_padframe_0/gpio_11_oe
 + gf180mcu_padframe_0/gpio_4_pulldown s2_an[0] gf180mcu_padframe_0/gpio_1_pulldown
 + gf180mcu_padframe_0/gpio_2_in gpio[10] s16_an[0] s13_an[0] gf180mcu_padframe_0/gpio_11_pulldown
 + s6_an[1] analog[1] s14_an[1] gf180mcu_padframe_0/gpio_10_in s4_an[0] s15_an[1] gpio[0]
 + gpio[9] s18_an[0] s16_an[1] gf180mcu_padframe_0/gpio_4_in gpio[7] gf180mcu_padframe_0/gpio_11_one
 + s9_an[0] s1_an[0] gf180mcu_padframe_0/gpio_0_ie s13_an[1] gf180mcu_padframe_0/SDO_pullup
-+ SDO gf180mcu_padframe_0/gpio_1_out s17_an[0] vdd5v0_uq2 s18_an[1] s12_an[1] gf180mcu_padframe_0/gpio_9_slew
++ SDO gf180mcu_padframe_0/gpio_1_out s17_an[0] s10_an[0] s18_an[1] s12_an[1] gf180mcu_padframe_0/gpio_9_slew
 + s15_an[0] vdd5v0 vddd gf180mcu_padframe_0/gpio_8_pullup gf180mcu_padframe_0/gpio_10_ie
 + s4_an[1] gf180mcu_padframe_0/clk_in analog[3] s11_an[0] vss5v0 gf180mcu_padframe_0/SDI_pullup
 + vss5v0 s12_an[0] gf180mcu_padframe_0/gpio_6_slew s17_an[1] vdd3v3 gf180mcu_padframe
 Xchipalooza_frame_wrapper_0 vddd vdd5v0 vdd3v3 s1_an[0] s1_an[1] s2_an[0] s2_an[1]
 + vss5v0 s3_an[0] s3_an[1] s4_an[0] vss5v0 s5_an[0] s5_an[1] s6_an[0] s6_an[1] s7_an[0]
 + s7_an[1] s8_an[0] s9_an[0] s9_an[1] s9_an[2] analog[0] analog[1] analog[2] analog[3]
-+ s10_an[0] s10_an[2] s11_an[0] s12_an[0] s12_an[1] s13_an[0] s13_an[1] s14_an[0]
++ s10_an[1] s10_an[2] s11_an[0] s12_an[0] s12_an[1] s13_an[0] s13_an[1] s14_an[0]
 + s14_an[1] s15_an[0] s16_an[0] s16_an[1] s17_an[0] s17_an[1] s18_an[0] s18_an[1]
 + gf180mcu_padframe_0/SDO_out gf180mcu_padframe_0/SDO_oe gf180mcu_padframe_0/SDO_ie
 + gf180mcu_padframe_0/SDO_pullup gf180mcu_padframe_0/SDO_pulldown gf180mcu_padframe_0/SDO_schmitt
@@ -60577,7 +60577,7 @@ Xchipalooza_frame_wrapper_0 vddd vdd5v0 vdd3v3 s1_an[0] s1_an[1] s2_an[0] s2_an[
 + vss5v0 gf180mcu_padframe_0/gpio_4_zero vss5v0 vdd3v3 vddd vss5v0 vss5v0 vss5v0 vdd3v3
 + vss5v0 gf180mcu_padframe_0/gpio_1_one vdd3v3 vdd5v0 vss5v0 vss5v0 vss5v0 vss5v0
 + vddd vdd3v3 vss5v0 vdd5v0 gf180mcu_padframe_0/gpio_1_zero vss5v0 vdd3v3 gf180mcu_padframe_0/SCK_one
-+ vss5v0 vss5v0 vss5v0 vdd3v3 vss5v0 vss5v0 vss5v0 vdd5v0_uq2 vss5v0 vss5v0 vdd3v3
++ vss5v0 vss5v0 vss5v0 vdd3v3 vss5v0 vss5v0 vss5v0 s10_an[0] vss5v0 vss5v0 vdd3v3
 + vss5v0 gf180mcu_padframe_0/clk_one vdd5v0 vss5v0 vdd5v0 vss5v0 vss5v0 vss5v0 gf180mcu_padframe_0/gpio_8_one
 + vddd vdd3v3 vss5v0 vss5v0 gf180mcu_padframe_0/gpio_10_zero vss5v0 vss5v0 vss5v0
 + vss5v0 gf180mcu_padframe_0/gpio_8_zero vss5v0 chipalooza_frame

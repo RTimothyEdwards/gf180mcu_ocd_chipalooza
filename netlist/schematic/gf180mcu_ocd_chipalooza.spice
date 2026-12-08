@@ -1,12 +1,12 @@
 ** sch_path: /home/tim/gits/gf180mcu_ocd_chipalooza/xschem/gf180mcu_ocd_chipalooza.sch
 .subckt gf180mcu_ocd_chipalooza SDO analog[3] analog[2] analog[1] analog[0] gpio[11] gpio[10] gpio[9] gpio[8] gpio[7] gpio[6]
-+ gpio[5] gpio[4] gpio[3] gpio[2] gpio[1] gpio[0] vdd5v0 vss5v0 vdd3v3 vss3v3 vddd SDI SCK clk CSB s18_an[1] s18_an[0] s17_an[1] s17_an[0]
-+ s16_an[1] s16_an[0] s15_an[1] s15_an[0] s14_an[1] s14_an[0] s13_an[1] s13_an[0] s12_an[1] s12_an[0] s11_an[0] s10_an[2] s10_an[1] s10_an[0]
-+ s9_an[2] s9_an[1] s9_an[0] s8_an[0] s7_an[1] s7_an[0] s6_an[1] s6_an[0] s5_an[1] s5_an[0] s4_an[1] s4_an[0] s3_an[1] s3_an[0] s2_an[1]
-+ s2_an[0] s1_an[1] s1_an[0]
-*.PININFO SDO:B analog[3:0]:B gpio[11:0]:B vdd5v0:B vss5v0:B vdd3v3:B vss3v3:B vddd:B SDI:I SCK:I clk:I CSB:I s18_an[1:0]:B
-*+ s17_an[1:0]:B s16_an[1:0]:B s15_an[1:0]:B s14_an[1:0]:B s13_an[1:0]:B s12_an[1:0]:B s11_an[0]:B s10_an[2:0]:B s9_an[2:0]:B s8_an[0]:B
-*+ s7_an[1:0]:B s6_an[1:0]:B s5_an[1:0]:B s4_an[1:0]:B s3_an[1:0]:B s2_an[1:0]:B s1_an[1:0]:B
++ gpio[5] gpio[4] gpio[3] gpio[2] gpio[1] gpio[0] vss5v0 vdd3v3 vddd SDI SCK clk CSB s18_an[1] s18_an[0] s17_an[1] s17_an[0] s16_an[1]
++ s16_an[0] s15_an[1] s15_an[0] s14_an[1] s14_an[0] s13_an[1] s13_an[0] s12_an[1] s12_an[0] s11_an[0] s10_an[2] s10_an[1] s10_an[0] s9_an[2]
++ s9_an[1] s9_an[0] s8_an[0] s7_an[1] s7_an[0] s6_an[1] s6_an[0] s5_an[1] s5_an[0] s4_an[1] s4_an[0] s3_an[1] s3_an[0] s2_an[1] s2_an[0]
++ s1_an[1] s1_an[0] vdd5v0
+*.PININFO SDO:B analog[3:0]:B gpio[11:0]:B vss5v0:B vdd3v3:B vddd:B SDI:I SCK:I clk:I CSB:I s18_an[1:0]:B s17_an[1:0]:B
+*+ s16_an[1:0]:B s15_an[1:0]:B s14_an[1:0]:B s13_an[1:0]:B s12_an[1:0]:B s11_an[0]:B s10_an[2:0]:B s9_an[2:0]:B s8_an[0]:B s7_an[1:0]:B
+*+ s6_an[1:0]:B s5_an[1:0]:B s4_an[1:0]:B s3_an[1:0]:B s2_an[1:0]:B s1_an[1:0]:B vdd5v0:B
 x1 vdd3v3 vss3v3 vdd5v0 vss5v0 vddd gpio[11] gpio[10] gpio[9] gpio[8] gpio[7] gpio[6] gpio[5] gpio[4] gpio[3] gpio[2] gpio[1]
 + gpio[0] analog[3] analog[2] analog[1] analog[0] SDO SDI CSB SCK clk s1_an[1] s1_an[0] s2_an[1] s2_an[0] s3_an[1] s3_an[0] s4_an[1]
 + s4_an[0] s5_an[1] s5_an[0] s6_an[1] s6_an[0] s7_an[1] s7_an[0] s8_an[0] s9_an[2] s9_an[1] s9_an[0] s10_an[2] s10_an[1] s10_an[0] s11_an[0]
@@ -46,6 +46,7 @@ x2 SDO_ie SDO_schmitt SDO_slew SDO_pullup SDO_pulldown SDO_zero clk_pullup clk_z
 * noconn #net5
 * noconn #net1
 * noconn #net2
+R1 vss3v3 vss5v0 0 m=1
 .ends
 
 * expanding   symbol:  chipalooza_frame.sym # of pins=65

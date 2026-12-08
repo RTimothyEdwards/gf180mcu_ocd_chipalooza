@@ -34,49 +34,59 @@ module constant_block (
     wire	one_unbuf;
     wire	zero_unbuf;
 
-    gf180mcu_tiehi const_one (
+    gf180mcu_as_sc_mcu7t3v3__tieh_4 const_one (
 `ifdef USE_POWER_PINS
             .VDD(vdd),
+            .VNW(vdd),
             .VSS(vss),
+            .VPW(vss),
 `endif
-            .L_HI(one_unbuf)
+            .ONE(one_unbuf)
     );
 
-    gf180mcu_tielo const_zero (
+    gf180mcu_as_sc_mcu7t3v3__tiel_4 const_zero (
 `ifdef USE_POWER_PINS
             .VDD(vdd),
+            .VNW(vdd),
             .VSS(vss),
+            .VPW(vss),
 `endif
-            .L_LO(zero_unbuf)
+            .ZERO(zero_unbuf)
     );
 
     /* Buffer the constant outputs (could be synthesized) */
 
-    gf180mcu_as_sc_mcu7t3v3__buff_8 const_one_buf (
+    gf180mcu_as_sc_mcu7t3v3__buff_12 const_one_buf (
 `ifdef USE_POWER_PINS
             .VDD(vdd),
+            .VNW(vdd),
             .VSS(vss),
+            .VPW(vss),
 `endif
             .A(one_unbuf),
-            .X(one)
+            .Y(one)
     );
 
-    gf180mcu_as_sc_mcu7t3v3__buff_8 const_zero_buf (
+    gf180mcu_as_sc_mcu7t3v3__buff_12 const_zero_buf (
 `ifdef USE_POWER_PINS
             .VDD(vdd),
+            .VNW(vdd),
             .VSS(vss),
+            .VPW(vss),
 `endif
             .A(zero_unbuf),
-            .X(zero)
+            .Y(zero)
     );
 
     /* For LVS purposes, enumerate the decap cells */
 
 `ifdef LVS
-    gf180mcu_as_sc_mcu7t3v3__fillcap_4 const_decap [3:0] (
+    gf180mcu_as_sc_mcu7t3v3__fillcap_4 const_decap [1:0] (
     `ifdef USE_POWER_PINS
             .VDD(vdd),
-            .VSS(vss)
+            .VNW(vdd),
+            .VSS(vss),
+            .VPW(vss)
     `endif
     );
 `endif

@@ -3019,6 +3019,31 @@ a_1188_2591#                                                                 |(n
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes bias_nset and bias_nset are equivalent.
+
+Class constant_block (0):  Merged 1 parallel devices.
+Class constant_block (1):  Merged 1 parallel devices.
+Subcircuit summary:
+Circuit 1: constant_block                                                    |Circuit 2: constant_block                                                    
+-----------------------------------------------------------------------------|-----------------------------------------------------------------------------
+gf180mcu_as_sc_mcu7t3v3__fillcap_4 (2->1)                                    |gf180mcu_as_sc_mcu7t3v3__fillcap_4 (2->1)                                    
+gf180mcu_as_sc_mcu7t3v3__tiel_4 (1)                                          |gf180mcu_as_sc_mcu7t3v3__tiel_4 (1)                                          
+gf180mcu_as_sc_mcu7t3v3__tieh_4 (1)                                          |gf180mcu_as_sc_mcu7t3v3__tieh_4 (1)                                          
+gf180mcu_as_sc_mcu7t3v3__buff_12 (2)                                         |gf180mcu_as_sc_mcu7t3v3__buff_12 (2)                                         
+Number of devices: 5                                                         |Number of devices: 5                                                         
+Number of nets: 6                                                            |Number of nets: 6                                                            
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: constant_block                                                    |Circuit 2: constant_block                                                    
+-----------------------------------------------------------------------------|-----------------------------------------------------------------------------
+zero                                                                         |zero                                                                         
+one                                                                          |one                                                                          
+vdd                                                                          |vdd                                                                          
+vss                                                                          |vss                                                                          
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes constant_block and constant_block are equivalent.
 Flattening unmatched subcell pfet_05v0_MGHZK5 in circuit hv_inv_1 (0)(1 instance)
 Flattening unmatched subcell nfet_05v0_XXEKSY in circuit hv_inv_1 (0)(1 instance)
 
@@ -5275,21 +5300,59 @@ A                                                                            |A
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_as_sc_mcu7t3v3__nand3b_2 and gf180mcu_as_sc_mcu7t3v3__nand3b_2 are equivalent.
+Flattening unmatched subcell GF_NI_FILL10_0 in circuit gf180mcu_ocd_io__fill10 (0)(1 instance)
+Flattening unmatched subcell GF_NI_FILL10_1 in circuit gf180mcu_ocd_io__fill10 (0)(1 instance)
+Flattening unmatched subcell POLY_SUB_FILL_1 in circuit gf180mcu_ocd_io__fill10 (0)(16 instances)
 
-Circuit 2 cell gf180mcu_ocd_io__fill10 is a black box; will not flatten Circuit 1
+Cell gf180mcu_ocd_io__fill10 (0) disconnected node: DVSS
+Cell gf180mcu_ocd_io__fill10 (0) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10 (1) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10 (1) disconnected node: DVSS
+Class gf180mcu_ocd_io__fill10 (0):  Merged 31 parallel devices.
+Cell gf180mcu_ocd_io__fill10 (0) disconnected node: DVSS
+Cell gf180mcu_ocd_io__fill10 (0) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10 (1) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10 (1) disconnected node: DVSS
+Subcircuit summary:
+Circuit 1: gf180mcu_ocd_io__fill10                                           |Circuit 2: gf180mcu_ocd_io__fill10                                           
+-----------------------------------------------------------------------------|-----------------------------------------------------------------------------
+cap_nmos_06v0 (32->1)                                                        |cap_nmos_06v0 (32->1)                                                        
+Number of devices: 1                                                         |Number of devices: 1                                                         
+Number of nets: 2                                                            |Number of nets: 2                                                            
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Netlists match uniquely.
 
 Subcircuit pins:
 Circuit 1: gf180mcu_ocd_io__fill10                                           |Circuit 2: gf180mcu_ocd_io__fill10                                           
 -----------------------------------------------------------------------------|-----------------------------------------------------------------------------
 VDD                                                                          |VDD                                                                          
-DVSS                                                                         |DVSS                                                                         
 VSS                                                                          |VSS                                                                          
+DVSS                                                                         |DVSS                                                                         
 DVDD                                                                         |DVDD                                                                         
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_ocd_io__fill10 and gf180mcu_ocd_io__fill10 are equivalent.
+Flattening unmatched subcell GF_NI_FILL5_0 in circuit gf180mcu_ocd_io__fill5 (0)(1 instance)
+Flattening unmatched subcell GF_NI_FILL5_1 in circuit gf180mcu_ocd_io__fill5 (0)(1 instance)
+Flattening unmatched subcell POLY_SUB_FILL in circuit gf180mcu_ocd_io__fill5 (0)(35 instances)
 
-Circuit 2 cell gf180mcu_ocd_io__fill5 is a black box; will not flatten Circuit 1
+Cell gf180mcu_ocd_io__fill5 (0) disconnected node: DVSS
+Cell gf180mcu_ocd_io__fill5 (0) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill5 (1) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill5 (1) disconnected node: DVSS
+Class gf180mcu_ocd_io__fill5 (0):  Merged 69 parallel devices.
+Cell gf180mcu_ocd_io__fill5 (0) disconnected node: DVSS
+Cell gf180mcu_ocd_io__fill5 (0) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill5 (1) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill5 (1) disconnected node: DVSS
+Subcircuit summary:
+Circuit 1: gf180mcu_ocd_io__fill5                                            |Circuit 2: gf180mcu_ocd_io__fill5                                            
+-----------------------------------------------------------------------------|-----------------------------------------------------------------------------
+cap_nmos_06v0 (70->1)                                                        |cap_nmos_06v0 (70->1)                                                        
+Number of devices: 1                                                         |Number of devices: 1                                                         
+Number of nets: 2                                                            |Number of nets: 2                                                            
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Netlists match uniquely.
 
 Subcircuit pins:
 Circuit 1: gf180mcu_ocd_io__fill5                                            |Circuit 2: gf180mcu_ocd_io__fill5                                            
@@ -5619,18 +5682,38 @@ DVDD_uq20                                                                    |(n
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes gf180mcu_ocd_io__vss and gf180mcu_ocd_io__vss are equivalent.
+Flattening unmatched subcell GF_NI_FILL10_0short in circuit gf180mcu_ocd_io__fill10x (0)(1 instance)
+Flattening unmatched subcell GF_NI_FILL10_1short in circuit gf180mcu_ocd_io__fill10x (0)(1 instance)
+Flattening unmatched subcell POLY_SUB_FILL_1 in circuit gf180mcu_ocd_io__fill10x (0)(14 instances)
 
-Circuit 2 cell gf180mcu_ocd_io__fill10x is a black box; will not flatten Circuit 1
-Warning: Equate pins:  cell gf180mcu_ocd_io__fill10x is a placeholder, treated as a black box.
+Cell gf180mcu_ocd_io__fill10x (0) disconnected node: DVSS
+Cell gf180mcu_ocd_io__fill10x (0) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10x (1) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10x (1) disconnected node: DVSS
+Class gf180mcu_ocd_io__fill10x (0):  Merged 27 parallel devices.
+Class gf180mcu_ocd_io__fill10x (1):  Merged 27 parallel devices.
+Cell gf180mcu_ocd_io__fill10x (0) disconnected node: DVSS
+Cell gf180mcu_ocd_io__fill10x (0) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10x (1) disconnected node: DVDD
+Cell gf180mcu_ocd_io__fill10x (1) disconnected node: DVSS
+Subcircuit summary:
+Circuit 1: gf180mcu_ocd_io__fill10x                                          |Circuit 2: gf180mcu_ocd_io__fill10x                                          
+-----------------------------------------------------------------------------|-----------------------------------------------------------------------------
+cap_nmos_06v0 (28->1)                                                        |cap_nmos_06v0 (28->1)                                                        
+constant_block (1)                                                           |constant_block (1)                                                           
+Number of devices: 2                                                         |Number of devices: 2                                                         
+Number of nets: 4                                                            |Number of nets: 4                                                            
+-----------------------------------------------------------------------------------------------------------------------------------------------------------
+Netlists match uniquely.
 
 Subcircuit pins:
 Circuit 1: gf180mcu_ocd_io__fill10x                                          |Circuit 2: gf180mcu_ocd_io__fill10x                                          
 -----------------------------------------------------------------------------|-----------------------------------------------------------------------------
-VDD                                                                          |VDD                                                                          
 one                                                                          |one                                                                          
 zero                                                                         |zero                                                                         
-DVSS                                                                         |DVSS                                                                         
+VDD                                                                          |VDD                                                                          
 VSS                                                                          |VSS                                                                          
+DVSS                                                                         |DVSS                                                                         
 DVDD                                                                         |DVDD                                                                         
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
@@ -9251,6 +9334,7 @@ Port matching may fail to disambiguate symmetries.
   Flattening non-matched subcircuits chipalooza_frame chipalooza_frame
 
 Removing zero-valued device r from cell gf180mcu_ocd_chipalooza (1) makes a better match
+Removing zero-valued device r from cell gf180mcu_ocd_chipalooza (1) makes a better match
 Making another compare attempt.
 
 Subcircuit summary:
@@ -9344,7 +9428,7 @@ s9_an[2]                                                                     |s9
 s9_an[1]                                                                     |s9_an[1]                                                                     
 s9_an[0]                                                                     |s9_an[0]                                                                     
 s10_an[2]                                                                    |s10_an[2]                                                                    
-s10_an[0]                                                                    |s10_an[1] **Mismatch**                                                       
+s10_an[1]                                                                    |s10_an[1]                                                                    
 s11_an[0]                                                                    |s11_an[0]                                                                    
 s12_an[1]                                                                    |s12_an[1]                                                                    
 s12_an[0]                                                                    |s12_an[0]                                                                    
@@ -9377,14 +9461,10 @@ SDI                                                                          |SD
 CSB                                                                          |CSB                                                                          
 SCK                                                                          |SCK                                                                          
 clk                                                                          |clk                                                                          
-vdd5v0_uq2                                                                   |s10_an[0] **Mismatch**                                                       
-(no pin, node is vss5v0)                                                     |vss3v3                                                                       
+s10_an[0]                                                                    |s10_an[0]                                                                    
 -----------------------------------------------------------------------------------------------------------------------------------------------------------
-Cell pin lists for gf180mcu_ocd_chipalooza and gf180mcu_ocd_chipalooza altered to match.
+Cell pin lists are equivalent.
 Device classes gf180mcu_ocd_chipalooza and gf180mcu_ocd_chipalooza are equivalent.
 
-The following subcircuits were treated as black boxes,
-and their contents were not compared:
-  Circuit (0): gf180mcu_ocd_io__fill10 gf180mcu_ocd_io__fill5 gf180mcu_ocd_io__fill10x
-
-Final result: Top level cell failed pin matching.
+Final result: Circuits match uniquely.
+.

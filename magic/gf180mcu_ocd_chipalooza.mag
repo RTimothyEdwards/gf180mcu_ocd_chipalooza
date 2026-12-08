@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796669047
+timestamp 1796679812
 << checkpaint >>
 rect 3190 3190 783210 1021210
 << metal5 >>
@@ -90,7 +90,7 @@ timestamp 1796252482
 transform 1 0 5200 0 1 5200
 box 69952 69953 706048 944049
 use gf180mcu_padframe  gf180mcu_padframe_0
-timestamp 1796521389
+timestamp 1796673376
 transform 1 0 5200 0 1 5200
 box 0 0 776000 1014000
 use gf180mcu_ws_ip__logo  gf180mcu_ws_ip__logo_0 wafer_space
@@ -148,10 +148,6 @@ flabel metal5 629500 5600 641500 17600 0 FreeSans 32000 0 0 0 gpio[6]
 port 13 nsew
 flabel metal5 669900 5600 681900 17600 0 FreeSans 32000 0 0 0 gpio[7]
 port 14 nsew
-flabel metal5 5600 914100 17600 926100 0 FreeSans 32000 0 0 0 s10_an[0]
-port 45 nsew
-flabel metal5 5600 880100 17600 892100 0 FreeSans 32000 0 0 0 s10_an[1]
-port 46 nsew
 flabel metal5 5600 846100 17600 858100 0 FreeSans 32000 0 0 0 s10_an[2]
 port 47 nsew
 flabel metal5 5600 812100 17600 824100 0 FreeSans 32000 0 0 0 vss3v3
@@ -222,10 +218,6 @@ flabel metal5 225500 1006800 237500 1018800 0 FreeSans 32000 0 0 0 vdd5v0
 port 15 nsew
 flabel metal5 185100 1006800 197100 1018800 0 FreeSans 32000 0 0 0 vdd5v0
 port 15 nsew
-flabel metal5 144700 1006800 156700 1018800 0 FreeSans 32000 0 0 0 vdd5v0
-port 15 nsew
-flabel metal5 104300 1006800 116300 1018800 0 FreeSans 32000 0 0 0 vdd5v0
-port 15 nsew
 flabel metal5 768800 98100 780800 110100 0 FreeSans 32000 0 0 0 vdd5v0
 port 15 nsew
 flabel metal5 768800 132100 780800 144100 0 FreeSans 32000 0 0 0 vdd3v3
@@ -278,4 +270,12 @@ flabel metal5 768800 914100 780800 926100 0 FreeSans 32000 0 0 0 s9_an[2]
 port 36 nsew
 flabel metal5 5600 506100 17600 518100 0 FreeSans 32000 0 0 0 vss5v0
 port 21 nsew
+flabel metal5 5600 880100 17600 892100 0 FreeSans 32000 0 0 0 vss3v3
+port 25 nsew
+flabel metal5 5600 914100 17600 926100 0 FreeSans 32000 0 0 0 s10_an[1]
+port 46 nsew
+flabel metal5 104300 1006800 116300 1018800 0 FreeSans 32000 0 0 0 vss3v3
+port 25 nsew
+flabel metal5 144700 1006800 156700 1018800 0 FreeSans 32000 0 0 0 s10_an[0]
+port 45 nsew
 << end >>
