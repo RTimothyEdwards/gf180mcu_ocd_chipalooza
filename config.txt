@@ -85,13 +85,18 @@ s8_source:	https://github.com/harrydshill/CMOS_INA_GF180MCU
 s9_source:	-
 s10_source:	-
 s11_source:	https://github.com/EngGhaith/The-Silent-Owl-GF180MCU-WB-LNA-Chipalooza
-s12_source:	-
+s12_source:	https://github.com/sckzor/CMOS_LNA
 s13_source:	https://github.com/GTIceLab/GF180_Chipalooza
 s14_source:	https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
 s15_source:	https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
 s16_source:	https://github.com/tatzelbrumm/gf180_cm_slot16
 s17_source:	https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
 s18_source:	https://github.com/victovats/chipalooza3-ldo-gf180
+
+# NOTE: Slot 1 and slot 12 have the same URL, which is intentional.  Slot 12 area
+# is shared by projects above and below it, and there is a slot 12 GDS in the same
+# project as slot 1 that adds a simple test structure.  All three projects sharing
+# slot 12 need to be carefully managed so they do not collide with each other.
 
 #--------------------------------------------------------------------------------------
 # Project	Branch		Commit
