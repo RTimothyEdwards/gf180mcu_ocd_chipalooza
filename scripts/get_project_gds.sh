@@ -358,6 +358,7 @@ fi
 	echo "# Slots left empty:     ${empty[*]}"
     fi
     echo "#"
+    echo "set missing_slots []"
     echo ""
     echo "# Positions are in microns, so that the internal-unit scaling of any"
     echo "# .mag file cannot come into it."
