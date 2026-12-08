@@ -134,7 +134,7 @@ slot_8:		Hill and Hoshino
 slot_9:		Hill and Hoshino
 slot_10:	Al Sabagh
 slot_11:	Al Sabagh
-slot_12:	(reserved)
+slot_12:	(shared)
 slot_13:	Hasler
 slot_14:	Dexter
 slot_15:	Munaut
