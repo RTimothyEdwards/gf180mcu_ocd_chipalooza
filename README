@@ -463,10 +463,14 @@ The following steps continue with the top-level chip integration
      not been attempted and would require converting the verilog of the
      padframe, wrapper, and top level cell to SPICE/CDL.
      
-(14) (Item to do, not yet automated)
+(14) (Not yet automated)
      Preparation for foundry submission:
+     Clone the "gf180mcu_precheck" repository from the Wafer.Space github
+     account.  Follow the instructions to run nix-shell and install (or
+     point to) the PDK.  Run precheck with something like the following:
 
-     GF has its own requirements for chip submission that are not
-     exactly compatible with this repository;  the entire project needs
-     to be copied into a compatible repository with various directories
-     populated as dictated by GF.  This step will be automated.
+     python3 precheck.py --input gf180mcu_ocd_chipalooza_final.gds.gz \
+		--top gf180mcu_ocd_chipalooza --threads 4 --workers max
+
+     The top level GDS *must* pass the precheck to be accepted by
+     Wafer.Space for manufacture.
