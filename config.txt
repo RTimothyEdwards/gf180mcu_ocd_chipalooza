@@ -145,8 +145,8 @@ slot_18:	Novatska
 #--------------------------------------------------------------------------------------
 # Pad name	Pad type			Core signal name
 #--------------------------------------------------------------------------------------
-s1_an[0]:	gf180mcu_ocd_io__asig_5p0		s1_an_0
-s1_an[1]:	gf180mcu_ocd_io__asig_5p0		s1_an_1
+s1_an[0]:	gf180mcu_ocd_io__asig_3p3		s1_an_0
+s1_an[1]:	gf180mcu_ocd_io__asig_3p3		s1_an_1
 s2_an[0]:	gf180mcu_ocd_io__asig_5p0		s2_an_0
 s2_an[1]:	gf180mcu_ocd_io__asig_5p0		s2_an_1
 s3_an[0]:	gf180mcu_ocd_io__asig_5p0		s3_an_0
@@ -157,27 +157,27 @@ s5_an[0]:	gf180mcu_ocd_io__asig_5p0		s5_an_0
 s5_an[1]:	gf180mcu_ocd_io__asig_5p0		s5_an_1
 s6_an[0]:	gf180mcu_ocd_io__asig_5p0		s6_an_0
 s6_an[1]:	gf180mcu_ocd_io__asig_5p0		s6_an_1
-s7_an[0]:	gf180mcu_ocd_io__asig_5p0		s7_an_0
-s7_an[1]:	gf180mcu_ocd_io__asig_5p0		s7_an_1
-s8_an[0]:	gf180mcu_ocd_io__asig_5p0		s8_an_0
-s9_an[0]:	gf180mcu_ocd_io__asig_5p0		s9_an_0
+s7_an[0]:	gf180mcu_ocd_io__asig_3p3		s7_an_0
+s7_an[1]:	gf180mcu_ocd_io__asig_3p3		s7_an_1
+s8_an[0]:	gf180mcu_ocd_io__asig_3p3		s8_an_0
+s9_an[0]:	gf180mcu_ocd_io__asig_3p3		s9_an_0
 s9_an[1]:	gf180mcu_ocd_io__asig_5p0		s9_an_1
 s9_an[2]:	gf180mcu_ocd_io__asig_5p0		s9_an_2
-s10_an[0]:	gf180mcu_ocd_io__asig_5p0		s10_an_0
+s10_an[0]:	gf180mcu_ocd_io__asig_5p0_minesd	s10_an_0
 s10_an[1]:	gf180mcu_ocd_io__asig_5p0		s10_an_1
-s10_an[2]:	gf180mcu_ocd_io__asig_5p0		s10_an_2
+s10_an[2]:	gf180mcu_ocd_io__asig_5p0_minesd	s10_an_2
 s11_an[0]:	gf180mcu_ocd_io__asig_5p0		s11_an_0
 s12_an[0]:	gf180mcu_ocd_io__asig_5p0		s12_an_0
 s12_an[1]:	gf180mcu_ocd_io__asig_5p0		s12_an_1
 s13_an[0]:	gf180mcu_ocd_io__asig_5p0		s13_an_0
 s13_an[1]:	gf180mcu_ocd_io__asig_5p0		s13_an_1
-s14_an[0]:	gf180mcu_ocd_io__asig_5p0		s14_an_0
-s14_an[1]:	gf180mcu_ocd_io__asig_5p0		s14_an_1
-s15_an[0]:	gf180mcu_ocd_io__asig_5p0		s15_an_0
-s15_an[1]:	gf180mcu_ocd_io__asig_5p0		s15_an_1
-s16_an[0]:	gf180mcu_ocd_io__asig_5p0		s16_an_0
-s16_an[1]:	gf180mcu_ocd_io__asig_5p0		s16_an_1
-s17_an[0]:	gf180mcu_ocd_io__asig_5p0		s17_an_0
-s17_an[1]:	gf180mcu_ocd_io__asig_5p0		s17_an_1
+s14_an[0]:	gf180mcu_ocd_io__asig_3p3		s14_an_0
+s14_an[1]:	gf180mcu_ocd_io__in_c			s14_an_1
+s15_an[0]:	gf180mcu_ocd_io__asig_noesd		s15_an_0
+s15_an[1]:	gf180mcu_ocd_io__asig_noesd		s15_an_1
+s16_an[0]:	gf180mcu_IOPadSingle2Diff		s16_an_0
+s16_an[1]:	gf180mcu_IOPadDiff2Single		s16_an_1
+s17_an[0]:	gf180mcu_ocd_io__asig_3p3		s17_an_0
+s17_an[1]:	gf180mcu_ocd_io__asig_3p3		s17_an_1
 s18_an[0]:	gf180mcu_ocd_io__asig_5p0		s18_an_0
 s18_an[1]:	gf180mcu_ocd_io__asig_5p0		s18_an_1
