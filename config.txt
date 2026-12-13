@@ -169,8 +169,8 @@ s10_an[2]:	gf180mcu_ocd_io__asig_5p0_minesd	s10_an_2
 s11_an[0]:	gf180mcu_ocd_io__asig_5p0		s11_an_0
 s12_an[0]:	gf180mcu_ocd_io__asig_5p0		s12_an_0
 s12_an[1]:	gf180mcu_ocd_io__asig_5p0		s12_an_1
-s13_an[0]:	gf180mcu_ocd_io__asig_5p0		s13_an_0
-s13_an[1]:	gf180mcu_ocd_io__asig_5p0		s13_an_1
+s13_an[0]:	gf180mcu_ocd_io__asig_noesd		s13_an_0
+s13_an[1]:	gf180mcu_ocd_io__asig_noesd		s13_an_1
 s14_an[0]:	gf180mcu_ocd_io__asig_3p3		s14_an_0
 s14_an[1]:	gf180mcu_ocd_io__in_c			s14_an_1
 s15_an[0]:	gf180mcu_ocd_io__asig_noesd		s15_an_0
