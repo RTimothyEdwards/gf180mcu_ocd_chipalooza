@@ -155,7 +155,7 @@ s4_an[0]:	gf180mcu_ocd_io__asig_5p0		s4_an_0
 s4_an[1]:	gf180mcu_ocd_io__asig_5p0		s4_an_1
 s5_an[0]:	gf180mcu_ocd_io__asig_5p0		s5_an_0
 s5_an[1]:	gf180mcu_ocd_io__asig_5p0		s5_an_1
-s6_an[0]:	gf180mcu_ocd_io__asig_5p0		s6_an_0
+s6_an[0]:	gf180mcu_ocd_io__asig_3p3		s6_an_0
 s6_an[1]:	gf180mcu_ocd_io__asig_5p0		s6_an_1
 s7_an[0]:	gf180mcu_ocd_io__asig_3p3		s7_an_0
 s7_an[1]:	gf180mcu_ocd_io__asig_3p3		s7_an_1
