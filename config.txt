@@ -78,7 +78,7 @@ s1_source:	https://github.com/sckzor/CMOS_LNA
 s2_source:	https://github.com/christoph-weiser/gf180mcu_cw_ip_vref
 s3_source:	https://github.com/htfab/hsxo-cpz3
 s4_source:	https://github.com/jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap
-s5_source:	https://github.com/juansebastian-moya/Chipalooza_2026_INL
+s5_source:	https://github.com/RTimothyEdwards/gf180mcu_inl_ip__chipalooza
 s6_source:	https://github.com/lhrodovalho/gf180mcu_rodovalho_ip__lpopamp
 s7_source:	https://github.com/arjun2000ananth/sar_adc_gf180
 s8_source:	https://github.com/harrydshill/CMOS_INA_GF180MCU
@@ -161,8 +161,8 @@ s7_an[0]:	gf180mcu_ocd_io__asig_3p3		s7_an_0
 s7_an[1]:	gf180mcu_ocd_io__asig_3p3		s7_an_1
 s8_an[0]:	gf180mcu_ocd_io__asig_3p3		s8_an_0
 s9_an[0]:	gf180mcu_ocd_io__asig_3p3		s9_an_0
-s9_an[1]:	gf180mcu_ocd_io__asig_5p0		s9_an_1
-s9_an[2]:	gf180mcu_ocd_io__asig_5p0		s9_an_2
+s9_an[1]:	gf180mcu_ocd_io__asig_3p3		s9_an_1
+s9_an[2]:	gf180mcu_ocd_io__asig_3p3		s9_an_2
 s10_an[0]:	gf180mcu_ocd_io__asig_5p0_minesd	s10_an_0
 s10_an[1]:	gf180mcu_ocd_io__asig_5p0		s10_an_1
 s10_an[2]:	gf180mcu_ocd_io__asig_5p0_minesd	s10_an_2
