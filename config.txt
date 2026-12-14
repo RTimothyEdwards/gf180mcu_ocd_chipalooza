@@ -79,7 +79,7 @@ s2_source:	https://github.com/christoph-weiser/gf180mcu_cw_ip_vref
 s3_source:	https://github.com/htfab/hsxo-cpz3
 s4_source:	https://github.com/jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap
 s5_source:	https://github.com/RTimothyEdwards/gf180mcu_inl_ip__chipalooza
-s6_source:	https://github.com/lhrodovalho/gf180mcu_rodovalho_ip__lpopamp
+s6_source:	https://github.com/Belal-Elshinnawey/gf180mcu_chipalooza_dac_and_opamp
 s7_source:	https://github.com/arjun2000ananth/sar_adc_gf180
 s8_source:	https://github.com/harrydshill/CMOS_INA_GF180MCU
 s9_source:	https://github.com/harrydshill/CMOS_INA_GF180MCU
@@ -97,6 +97,9 @@ s18_source:	https://github.com/victovats/chipalooza3-ldo-gf180
 # is shared by projects above and below it, and there is a slot 12 GDS in the same
 # project as slot 1 that adds a simple test structure.  All three projects sharing
 # slot 12 need to be carefully managed so they do not collide with each other.
+# Also note: The origial source for slot 6 can be found at
+# https://github.com/lhrodovalho/gf180mcu_rodovalho_ip__lpopamp;  the URL above
+# adds another project into the same slot, using non-overlapping resources.
 
 #--------------------------------------------------------------------------------------
 # Project	Branch		Commit
