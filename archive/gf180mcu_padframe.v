@@ -175,7 +175,7 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    // 3.3V domain power split cells
+    // 3.3V domain power split cells (custom)
 
     gf180mcu_ocd_io__v3brk5 splitter[1:0] (
 	`ifdef USE_POWER_PINS
@@ -1125,15 +1125,26 @@ module gf180mcu_padframe (
 
     /* Constant blocks (in fill10x spacers) */
 
-    gf180mcu_ocd_io__fill10x gpio_constants [11:0] (
+    gf180mcu_ocd_io__fill10x gpio_constants_top [3:0] (
+	`ifdef USE_POWER_PINS
+	    .DVDD(vdd5v0),
+	    .DVSS(vss5v0),
+	    .VDD(vdd3v3),
+	    .VSS(vss3v3)
+	`endif	/* USE_POWER_PINS */
+	.one(gpio_one[11:8]),
+	.zero(gpio_zero[11:8])
+    );
+
+    gf180mcu_ocd_io__fill10x gpio_constants_bottom [7:0] (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vddd),
 	    .VSS(vss3v3)
 	`endif	/* USE_POWER_PINS */
-	.one(gpio_one),
-	.zero(gpio_zero)
+	.one(gpio_one[7:0]),
+	.zero(gpio_zero[7:0])
     );
 
     gf180mcu_ocd_io__fill10x SDO_constants (

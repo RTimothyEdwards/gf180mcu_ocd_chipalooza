@@ -77,11 +77,15 @@ module gf180mcu_padframe (
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
+    output wire s14_an_1_in,
+    input wire s14_an_1_pullup,
+    input wire s14_an_1_pulldown,
+    output wire s14_an_1_one,
+    output wire s14_an_1_zero,
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
-    // (analog core pin = pad pin)
-    // (analog core pin = pad pin)
-    // (analog core pin = pad pin)
+    INPUT_OUTPUT_LIST
+    INPUT_OUTPUT_LIST
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
     // (analog core pin = pad pin)
@@ -449,25 +453,25 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s1_an_0 (
+    gf180mcu_ocd_io__asig_3p3 pad_s1_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-    .ASIG5V(s1_an[0])
+	.ASIG3V3(s1_an[0])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s1_an_1 (
+    gf180mcu_ocd_io__asig_3p3 pad_s1_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s1_an[1])
+	.ASIG3V3(s1_an[1])
 	// (core signal name = pad name)
     );
 
@@ -577,14 +581,14 @@ module gf180mcu_padframe (
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s6_an_0 (
+    gf180mcu_ocd_io__asig_3p3 pad_s6_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s6_an[0])
+	.ASIG3V3(s6_an[0])
 	// (core signal name = pad name)
     );
 
@@ -608,36 +612,36 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s7_an_0 (
+    gf180mcu_ocd_io__asig_3p3 pad_s7_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s7_an[0])
+	.ASIG3V3(s7_an[0])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s7_an_1 (
+    gf180mcu_ocd_io__asig_3p3 pad_s7_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s7_an[1])
+	.ASIG3V3(s7_an[1])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s8_an_0 (
+    gf180mcu_ocd_io__asig_3p3 pad_s8_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s8_an[0])
+	.ASIG3V3(s8_an[0])
 	// (core signal name = pad name)
     );
 
@@ -650,36 +654,36 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s9_an_0 (
+    gf180mcu_ocd_io__asig_3p3 pad_s9_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s9_an[0])
+	.ASIG3V3(s9_an[0])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s9_an_1 (
+    gf180mcu_ocd_io__asig_3p3 pad_s9_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s9_an[1])
+	.ASIG3V3(s9_an[1])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s9_an_2 (
+    gf180mcu_ocd_io__asig_3p3 pad_s9_an_2 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s9_an[2])
+	.ASIG3V3(s9_an[2])
 	// (core signal name = pad name)
     );
 
@@ -842,7 +846,7 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s10_an_0 (
+    gf180mcu_ocd_io__asig_5p0_minesd pad_s10_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
@@ -884,7 +888,7 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s10_an_2 (
+    gf180mcu_ocd_io__asig_5p0_minesd pad_s10_an_2 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
@@ -946,48 +950,50 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s13_an_0 (
+    gf180mcu_ocd_io__asig_noesd pad_s13_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s13_an[0])
+	.ASIG(s13_an[0])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s13_an_1 (
+    gf180mcu_ocd_io__asig_noesd pad_s13_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s13_an[1])
+	.ASIG(s13_an[1])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s14_an_0 (
+    gf180mcu_ocd_io__asig_3p3 pad_s14_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s14_an[0])
+	.ASIG3V3(s14_an[0])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s14_an_1 (
+    gf180mcu_ocd_io__in_c pad_s14_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s14_an[1])
-	// (core signal name = pad name)
+	.PAD(s14_an[1]),
+	.Y(s14_an_1_in),
+	.PU(s14_an_1_pullup),
+	.PD(s14_an_1_pulldown)
     );
 
     gf180mcu_ocd_io__dvss pad_vss5v0_5 (
@@ -999,48 +1005,48 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s15_an_0 (
+    gf180mcu_ocd_io__asig_noesd pad_s15_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s15_an[0])
+	.ASIG(s15_an[0])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s15_an_1 (
+    gf180mcu_ocd_io__asig_noesd pad_s15_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s15_an[1])
+	.ASIG(s15_an[1])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s16_an_0 (
+    gf180mcu_IOPadSingle2Diff pad_s16_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s16_an[0])
-	// (core signal name = pad name)
+	.PAD(s16_an[0]),
+	PAD_16_0_SIGNALS
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s16_an_1 (
+    gf180mcu_IOPadDiff2Single pad_s16_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s16_an[1])
-	// (core signal name = pad name)
+	.PAD(s16_an[1]),
+	PAD_16_1_SIGNALS
     );
 
     gf180mcu_ocd_io__vss pad_vss3v3_5 (
@@ -1052,25 +1058,25 @@ module gf180mcu_padframe (
 	`endif	/* USE_POWER_PINS */
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s17_an_0 (
+    gf180mcu_ocd_io__asig_3p3 pad_s17_an_0 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s17_an[0])
+	.ASIG3V3(s17_an[0])
 	// (core signal name = pad name)
     );
 
-    gf180mcu_ocd_io__asig_5p0 pad_s17_an_1 (
+    gf180mcu_ocd_io__asig_3p3 pad_s17_an_1 (
 	`ifdef USE_POWER_PINS
 	    .DVDD(vdd5v0),
 	    .DVSS(vss5v0),
 	    .VDD(vdd3v3),
 	    .VSS(vss3v3),
 	`endif	/* USE_POWER_PINS */
-	.ASIG5V(s17_an[1])
+	.ASIG3V3(s17_an[1])
 	// (core signal name = pad name)
     );
 

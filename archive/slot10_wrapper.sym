@@ -9,9 +9,12 @@ S {}
 E {}
 P 4 5 0 0 0 -380 200 -380 200 0 0 0 {}
 T {slot10_wrapper} 100.0 -398.0 0 0 0.3 0.3 {hcenter=true}
+L 4 -20 -320 0 -320 {}
+T {vss3v3} 5 -320.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -322.5 -17.5 -317.5 {name=vss3v3 dir=inout}
 L 4 -20 -360 0 -360 {}
-T {s10_an[0:2]} 5 -360.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -362.5 -17.5 -357.5 {name=s10_an[0:2] dir=inout}
+T {s10_an[1:2]} 5 -360.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -362.5 -17.5 -357.5 {name=s10_an[1:2] dir=inout}
 L 4 -20 -240 0 -240 {}
 T {vdd_3v3} 5 -240.0 0 0 0.25 0.25 {vcenter=true}
 B 5 -22.5 -242.5 -17.5 -237.5 {name=vdd_3v3 dir=inout}

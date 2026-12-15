@@ -1,7 +1,7 @@
 magic
 tech gf180mcuD
 magscale 1 10
-timestamp 1796673376
+timestamp 1797349445
 << checkpaint >>
 rect 67942 67942 708058 946058
 << obsm1 >>
@@ -279,17 +279,19 @@ rect 70000 604468 70800 613332
 rect 705200 604468 706000 613332
 rect 70000 570468 70800 579332
 rect 705200 570468 706000 579332
-rect 70000 536468 70800 545332
+rect 69952 549766 70800 549842
+rect 69952 549578 70800 549654
+rect 69952 547131 70770 547207
+rect 69952 546258 70770 546334
 rect 705200 536468 706000 545332
+rect 69952 534152 70770 534228
 rect 70000 499672 70270 514128
 rect 705730 499672 706000 514128
 rect 70000 468468 70800 477332
 rect 705200 468468 706000 477332
 rect 70000 434468 70800 443332
 rect 705200 434468 706000 443332
-rect 70000 400468 70800 409332
 rect 705200 400468 706000 409332
-rect 70000 366468 70800 375332
 rect 705200 366468 706000 375332
 rect 70000 329672 70270 344128
 rect 705730 329672 706000 344128
@@ -923,16 +925,16 @@ flabel metal3 70200 604468 70600 613332 0 FreeSans 3200 90 0 0 s13_an[1]
 port 52 nsew
 flabel metal3 70200 570468 70600 579332 0 FreeSans 3200 90 0 0 s14_an[0]
 port 53 nsew
-flabel metal3 70200 536468 70600 545332 0 FreeSans 3200 90 0 0 s14_an[1]
-port 54 nsew
+flabel metal3 69970 534152 70770 534228 0 FreeSans 480 0 0 0 s14_an_1_in
+port 179 nsew
+flabel metal3 69970 547131 70770 547207 0 FreeSans 480 0 0 0 s14_an_1_pullup
+port 180 nsew
+flabel metal3 69970 546258 70770 546334 0 FreeSans 480 0 0 0 s14_an_1_pulldown
+port 181 nsew
 flabel metal3 70200 468468 70600 477332 0 FreeSans 3200 90 0 0 s15_an[0]
 port 55 nsew
 flabel metal3 70200 434468 70600 443332 0 FreeSans 3200 90 0 0 s15_an[1]
 port 56 nsew
-flabel metal3 70200 400468 70600 409332 0 FreeSans 3200 90 0 0 s16_an[0]
-port 57 nsew
-flabel metal3 70200 366468 70600 375332 0 FreeSans 3200 90 0 0 s16_an[1]
-port 58 nsew
 flabel metal3 70200 298468 70600 307332 0 FreeSans 3200 90 0 0 s17_an[0]
 port 59 nsew
 flabel metal3 70200 264468 70600 273332 0 FreeSans 3200 90 0 0 s17_an[1]
@@ -942,73 +944,77 @@ port 61 nsew
 flabel metal3 70200 196468 70600 205332 0 FreeSans 3200 90 0 0 s18_an[1]
 port 62 nsew
 flabel metal2 113346 70000 113422 70800 0 FreeSans 480 90 0 0 SDO_zero
-port 179 nsew
-flabel metal2 113158 70000 113234 70800 0 FreeSans 480 90 0 0 SDO_one
-port 180 nsew
-flabel metal2 153746 70000 153822 70800 0 FreeSans 480 90 0 0 SDI_zero
-port 181 nsew
-flabel metal2 153558 70000 153634 70800 0 FreeSans 480 90 0 0 SDI_one
 port 182 nsew
-flabel metal2 194146 70000 194222 70800 0 FreeSans 480 90 0 0 CSB_zero
+flabel metal2 113158 70000 113234 70800 0 FreeSans 480 90 0 0 SDO_one
 port 183 nsew
-flabel metal2 193958 70000 194034 70800 0 FreeSans 480 90 0 0 CSB_one
+flabel metal2 153746 70000 153822 70800 0 FreeSans 480 90 0 0 SDI_zero
 port 184 nsew
-flabel metal2 234546 70000 234622 70800 0 FreeSans 480 90 0 0 SCK_zero
+flabel metal2 153558 70000 153634 70800 0 FreeSans 480 90 0 0 SDI_one
 port 185 nsew
-flabel metal2 234358 70000 234434 70800 0 FreeSans 480 90 0 0 SCK_one
+flabel metal2 194146 70000 194222 70800 0 FreeSans 480 90 0 0 CSB_zero
 port 186 nsew
-flabel metal2 274946 70000 275022 70800 0 FreeSans 480 90 0 0 clk_zero
+flabel metal2 193958 70000 194034 70800 0 FreeSans 480 90 0 0 CSB_one
 port 187 nsew
-flabel metal2 274758 70000 274834 70800 0 FreeSans 480 90 0 0 clk_one
+flabel metal2 234546 70000 234622 70800 0 FreeSans 480 90 0 0 SCK_zero
 port 188 nsew
-flabel metal2 396146 70000 396222 70800 0 FreeSans 480 90 0 0 gpio_0_zero
+flabel metal2 234358 70000 234434 70800 0 FreeSans 480 90 0 0 SCK_one
 port 189 nsew
-flabel metal2 395958 70000 396034 70800 0 FreeSans 480 90 0 0 gpio_0_one
+flabel metal2 274946 70000 275022 70800 0 FreeSans 480 90 0 0 clk_zero
 port 190 nsew
-flabel metal2 436546 70000 436622 70800 0 FreeSans 480 90 0 0 gpio_1_zero
+flabel metal2 274758 70000 274834 70800 0 FreeSans 480 90 0 0 clk_one
 port 191 nsew
-flabel metal2 436358 70000 436434 70800 0 FreeSans 480 90 0 0 gpio_1_one
+flabel metal2 396146 70000 396222 70800 0 FreeSans 480 90 0 0 gpio_0_zero
 port 192 nsew
-flabel metal2 476946 70000 477022 70800 0 FreeSans 480 90 0 0 gpio_2_zero
+flabel metal2 395958 70000 396034 70800 0 FreeSans 480 90 0 0 gpio_0_one
 port 193 nsew
-flabel metal2 476758 70000 476834 70800 0 FreeSans 480 90 0 0 gpio_2_one
+flabel metal2 436546 70000 436622 70800 0 FreeSans 480 90 0 0 gpio_1_zero
 port 194 nsew
-flabel metal2 517346 70000 517422 70800 0 FreeSans 480 90 0 0 gpio_3_zero
+flabel metal2 436358 70000 436434 70800 0 FreeSans 480 90 0 0 gpio_1_one
 port 195 nsew
-flabel metal2 517158 70000 517234 70800 0 FreeSans 480 90 0 0 gpio_3_one
+flabel metal2 476946 70000 477022 70800 0 FreeSans 480 90 0 0 gpio_2_zero
 port 196 nsew
-flabel metal2 557746 70000 557822 70800 0 FreeSans 480 90 0 0 gpio_4_zero
+flabel metal2 476758 70000 476834 70800 0 FreeSans 480 90 0 0 gpio_2_one
 port 197 nsew
-flabel metal2 557558 70000 557634 70800 0 FreeSans 480 90 0 0 gpio_4_one
+flabel metal2 517346 70000 517422 70800 0 FreeSans 480 90 0 0 gpio_3_zero
 port 198 nsew
-flabel metal2 598146 70000 598222 70800 0 FreeSans 480 90 0 0 gpio_5_zero
+flabel metal2 517158 70000 517234 70800 0 FreeSans 480 90 0 0 gpio_3_one
 port 199 nsew
-flabel metal2 597958 70000 598034 70800 0 FreeSans 480 90 0 0 gpio_5_one
+flabel metal2 557746 70000 557822 70800 0 FreeSans 480 90 0 0 gpio_4_zero
 port 200 nsew
-flabel metal2 638546 70000 638622 70800 0 FreeSans 480 90 0 0 gpio_6_zero
+flabel metal2 557558 70000 557634 70800 0 FreeSans 480 90 0 0 gpio_4_one
 port 201 nsew
-flabel metal2 638358 70000 638434 70800 0 FreeSans 480 90 0 0 gpio_6_one
+flabel metal2 598146 70000 598222 70800 0 FreeSans 480 90 0 0 gpio_5_zero
 port 202 nsew
-flabel metal2 678946 70000 679022 70800 0 FreeSans 480 90 0 0 gpio_7_zero
+flabel metal2 597958 70000 598034 70800 0 FreeSans 480 90 0 0 gpio_5_one
 port 203 nsew
-flabel metal2 678758 70000 678834 70800 0 FreeSans 480 90 0 0 gpio_7_one
+flabel metal2 638546 70000 638622 70800 0 FreeSans 480 90 0 0 gpio_6_zero
 port 204 nsew
-flabel metal2 638978 943200 639054 944000 0 FreeSans 480 90 0 0 gpio_8_zero
+flabel metal2 638358 70000 638434 70800 0 FreeSans 480 90 0 0 gpio_6_one
 port 205 nsew
-flabel metal2 639166 943200 639242 944000 0 FreeSans 480 90 0 0 gpio_8_one
+flabel metal2 678946 70000 679022 70800 0 FreeSans 480 90 0 0 gpio_7_zero
 port 206 nsew
-flabel metal2 598578 943200 598654 944000 0 FreeSans 480 90 0 0 gpio_9_zero
+flabel metal2 678758 70000 678834 70800 0 FreeSans 480 90 0 0 gpio_7_one
 port 207 nsew
-flabel metal2 598766 943200 598842 944000 0 FreeSans 480 90 0 0 gpio_9_one
+flabel metal2 638978 943200 639054 944000 0 FreeSans 480 90 0 0 gpio_8_zero
 port 208 nsew
-flabel metal2 558178 943200 558254 944000 0 FreeSans 480 90 0 0 gpio_10_zero
+flabel metal2 639166 943200 639242 944000 0 FreeSans 480 90 0 0 gpio_8_one
 port 209 nsew
-flabel metal2 558366 943200 558442 944000 0 FreeSans 480 90 0 0 gpio_10_one
+flabel metal2 598578 943200 598654 944000 0 FreeSans 480 90 0 0 gpio_9_zero
 port 210 nsew
-flabel metal2 517778 943200 517854 944000 0 FreeSans 480 90 0 0 gpio_11_zero
+flabel metal2 598766 943200 598842 944000 0 FreeSans 480 90 0 0 gpio_9_one
 port 211 nsew
-flabel metal2 517966 943200 518042 944000 0 FreeSans 480 90 0 0 gpio_11_one
+flabel metal2 558178 943200 558254 944000 0 FreeSans 480 90 0 0 gpio_10_zero
 port 212 nsew
+flabel metal2 558366 943200 558442 944000 0 FreeSans 480 90 0 0 gpio_10_one
+port 213 nsew
+flabel metal2 517778 943200 517854 944000 0 FreeSans 480 90 0 0 gpio_11_zero
+port 214 nsew
+flabel metal2 517966 943200 518042 944000 0 FreeSans 480 90 0 0 gpio_11_one
+port 215 nsew
+flabel metal3 70000 549578 70800 549654 0 FreeSans 480 0 0 0 s14_an_1_zero
+port 216 nsew
+flabel metal3 70000 549766 70800 549842 0 FreeSans 480 0 0 0 s14_an_1_one
+port 217 nsew
 flabel metal4 299872 70200 314328 70800 0 FreeSans 4800 0 0 0 vddd
 port 6 nsew
 flabel metal4 340272 70200 354728 70800 0 FreeSans 4800 0 0 0 vddd

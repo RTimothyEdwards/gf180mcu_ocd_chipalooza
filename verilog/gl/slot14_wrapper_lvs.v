@@ -10,6 +10,11 @@
 
 module slot14_wrapper (
     inout [0:1] s14_an,
+    inout s14_an_1_in,
+    inout s14_an_1_pullup,
+    inout s14_an_1_pulldown,
+    inout s14_an_1_zero,
+    inout s14_an_1_one,
     inout vdd_3v3,
     inout vss_5v0,
     inout vdd_5v0,

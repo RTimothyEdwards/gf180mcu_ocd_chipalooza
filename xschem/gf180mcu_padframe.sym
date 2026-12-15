@@ -7,8 +7,8 @@ template="name=x1"
 V {}
 S {}
 E {}
-P 4 5 0 0 0 -1060 230 -1060 230 0 0 0 {}
-T {gf180mcu_padframe} 115.0 -1078.0 0 0 0.3 0.3 {hcenter=true}
+P 4 5 0 0 0 -1100 230 -1100 230 0 0 0 {}
+T {gf180mcu_padframe} 115.0 -1118.0 0 0 0.3 0.3 {hcenter=true}
 L 4 -20 -20 0 -20 {}
 T {vdd3v3} 5 -20.0 0 0 0.25 0.25 {vcenter=true}
 B 5 -22.5 -22.5 -17.5 -17.5 {name=vdd3v3 dir=inout}
@@ -100,122 +100,137 @@ L 4 -20 -600 0 -600 {}
 T {s18_an[1:0]} 5 -600.0 0 0 0.25 0.25 {vcenter=true}
 B 5 -22.5 -602.5 -17.5 -597.5 {name=s18_an[1:0] dir=inout}
 L 4 230 -20 250 -20 {}
-T {gpio_in[11:0]} 225 -20.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -22.5 252.5 -17.5 {name=gpio_in[11:0] dir=out}
-L 4 230 -40 250 -40 {}
-T {gpio_zero[11:0]} 225 -40.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -42.5 252.5 -37.5 {name=gpio_zero[11:0] dir=out}
-L 4 230 -60 250 -60 {}
-T {gpio_one[11:0]} 225 -60.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -62.5 252.5 -57.5 {name=gpio_one[11:0] dir=out}
+T {s14_an_1_in} 225 -20.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -22.5 252.5 -17.5 {name=s14_an_1_in dir=out}
 L 4 -20 -620 0 -620 {}
-T {gpio_out[11:0]} 5 -620.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -622.5 -17.5 -617.5 {name=gpio_out[11:0] dir=in}
+T {s14_an_1_pullup} 5 -620.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -622.5 -17.5 -617.5 {name=s14_an_1_pullup dir=in}
 L 4 -20 -640 0 -640 {}
-T {gpio_oe[11:0]} 5 -640.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -642.5 -17.5 -637.5 {name=gpio_oe[11:0] dir=in}
-L 4 -20 -660 0 -660 {}
-T {gpio_ie[11:0]} 5 -660.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -662.5 -17.5 -657.5 {name=gpio_ie[11:0] dir=in}
-L 4 -20 -680 0 -680 {}
-T {gpio_slew[11:0]} 5 -680.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -682.5 -17.5 -677.5 {name=gpio_slew[11:0] dir=in}
-L 4 -20 -700 0 -700 {}
-T {gpio_schmitt[11:0]} 5 -700.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -702.5 -17.5 -697.5 {name=gpio_schmitt[11:0] dir=in}
-L 4 -20 -720 0 -720 {}
-T {gpio_pullup[11:0]} 5 -720.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -722.5 -17.5 -717.5 {name=gpio_pullup[11:0] dir=in}
-L 4 -20 -740 0 -740 {}
-T {gpio_pulldown[11:0]} 5 -740.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -742.5 -17.5 -737.5 {name=gpio_pulldown[11:0] dir=in}
+T {s14_an_1_pulldown} 5 -640.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -642.5 -17.5 -637.5 {name=s14_an_1_pulldown dir=in}
+L 4 230 -40 250 -40 {}
+T {s14_an_1_one} 225 -40.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -42.5 252.5 -37.5 {name=s14_an_1_one dir=out}
+L 4 230 -60 250 -60 {}
+T {s14_an_1_zero} 225 -60.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -62.5 252.5 -57.5 {name=s14_an_1_zero dir=out}
 L 4 230 -80 250 -80 {}
-T {SDO_in} 225 -80.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -82.5 252.5 -77.5 {name=SDO_in dir=out}
+T {gpio_in[11:0]} 225 -80.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -82.5 252.5 -77.5 {name=gpio_in[11:0] dir=out}
 L 4 230 -100 250 -100 {}
-T {SDO_zero} 225 -100.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -102.5 252.5 -97.5 {name=SDO_zero dir=out}
+T {gpio_zero[11:0]} 225 -100.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -102.5 252.5 -97.5 {name=gpio_zero[11:0] dir=out}
 L 4 230 -120 250 -120 {}
-T {SDO_one} 225 -120.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -122.5 252.5 -117.5 {name=SDO_one dir=out}
+T {gpio_one[11:0]} 225 -120.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -122.5 252.5 -117.5 {name=gpio_one[11:0] dir=out}
+L 4 -20 -660 0 -660 {}
+T {gpio_out[11:0]} 5 -660.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -662.5 -17.5 -657.5 {name=gpio_out[11:0] dir=in}
+L 4 -20 -680 0 -680 {}
+T {gpio_oe[11:0]} 5 -680.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -682.5 -17.5 -677.5 {name=gpio_oe[11:0] dir=in}
+L 4 -20 -700 0 -700 {}
+T {gpio_ie[11:0]} 5 -700.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -702.5 -17.5 -697.5 {name=gpio_ie[11:0] dir=in}
+L 4 -20 -720 0 -720 {}
+T {gpio_slew[11:0]} 5 -720.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -722.5 -17.5 -717.5 {name=gpio_slew[11:0] dir=in}
+L 4 -20 -740 0 -740 {}
+T {gpio_schmitt[11:0]} 5 -740.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -742.5 -17.5 -737.5 {name=gpio_schmitt[11:0] dir=in}
 L 4 -20 -760 0 -760 {}
-T {SDO_out} 5 -760.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -762.5 -17.5 -757.5 {name=SDO_out dir=in}
+T {gpio_pullup[11:0]} 5 -760.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -762.5 -17.5 -757.5 {name=gpio_pullup[11:0] dir=in}
 L 4 -20 -780 0 -780 {}
-T {SDO_oe} 5 -780.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -782.5 -17.5 -777.5 {name=SDO_oe dir=in}
-L 4 -20 -800 0 -800 {}
-T {SDO_ie} 5 -800.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -802.5 -17.5 -797.5 {name=SDO_ie dir=in}
-L 4 -20 -820 0 -820 {}
-T {SDO_slew} 5 -820.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -822.5 -17.5 -817.5 {name=SDO_slew dir=in}
-L 4 -20 -840 0 -840 {}
-T {SDO_schmitt} 5 -840.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -842.5 -17.5 -837.5 {name=SDO_schmitt dir=in}
-L 4 -20 -860 0 -860 {}
-T {SDO_pullup} 5 -860.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -862.5 -17.5 -857.5 {name=SDO_pullup dir=in}
-L 4 -20 -880 0 -880 {}
-T {SDO_pulldown} 5 -880.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -882.5 -17.5 -877.5 {name=SDO_pulldown dir=in}
+T {gpio_pulldown[11:0]} 5 -780.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -782.5 -17.5 -777.5 {name=gpio_pulldown[11:0] dir=in}
 L 4 230 -140 250 -140 {}
-T {SDI_in} 225 -140.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -142.5 252.5 -137.5 {name=SDI_in dir=out}
+T {SDO_in} 225 -140.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -142.5 252.5 -137.5 {name=SDO_in dir=out}
 L 4 230 -160 250 -160 {}
-T {SDI_zero} 225 -160.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -162.5 252.5 -157.5 {name=SDI_zero dir=out}
+T {SDO_zero} 225 -160.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -162.5 252.5 -157.5 {name=SDO_zero dir=out}
 L 4 230 -180 250 -180 {}
-T {SDI_one} 225 -180.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -182.5 252.5 -177.5 {name=SDI_one dir=out}
+T {SDO_one} 225 -180.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -182.5 252.5 -177.5 {name=SDO_one dir=out}
+L 4 -20 -800 0 -800 {}
+T {SDO_out} 5 -800.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -802.5 -17.5 -797.5 {name=SDO_out dir=in}
+L 4 -20 -820 0 -820 {}
+T {SDO_oe} 5 -820.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -822.5 -17.5 -817.5 {name=SDO_oe dir=in}
+L 4 -20 -840 0 -840 {}
+T {SDO_ie} 5 -840.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -842.5 -17.5 -837.5 {name=SDO_ie dir=in}
+L 4 -20 -860 0 -860 {}
+T {SDO_slew} 5 -860.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -862.5 -17.5 -857.5 {name=SDO_slew dir=in}
+L 4 -20 -880 0 -880 {}
+T {SDO_schmitt} 5 -880.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -882.5 -17.5 -877.5 {name=SDO_schmitt dir=in}
 L 4 -20 -900 0 -900 {}
-T {SDI_pullup} 5 -900.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -902.5 -17.5 -897.5 {name=SDI_pullup dir=in}
+T {SDO_pullup} 5 -900.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -902.5 -17.5 -897.5 {name=SDO_pullup dir=in}
 L 4 -20 -920 0 -920 {}
-T {SDI_pulldown} 5 -920.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -922.5 -17.5 -917.5 {name=SDI_pulldown dir=in}
+T {SDO_pulldown} 5 -920.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -922.5 -17.5 -917.5 {name=SDO_pulldown dir=in}
 L 4 230 -200 250 -200 {}
-T {CSB_in} 225 -200.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -202.5 252.5 -197.5 {name=CSB_in dir=out}
+T {SDI_in} 225 -200.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -202.5 252.5 -197.5 {name=SDI_in dir=out}
 L 4 230 -220 250 -220 {}
-T {CSB_zero} 225 -220.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -222.5 252.5 -217.5 {name=CSB_zero dir=out}
+T {SDI_zero} 225 -220.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -222.5 252.5 -217.5 {name=SDI_zero dir=out}
 L 4 230 -240 250 -240 {}
-T {CSB_one} 225 -240.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -242.5 252.5 -237.5 {name=CSB_one dir=out}
+T {SDI_one} 225 -240.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -242.5 252.5 -237.5 {name=SDI_one dir=out}
 L 4 -20 -940 0 -940 {}
-T {CSB_pullup} 5 -940.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -942.5 -17.5 -937.5 {name=CSB_pullup dir=in}
+T {SDI_pullup} 5 -940.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -942.5 -17.5 -937.5 {name=SDI_pullup dir=in}
 L 4 -20 -960 0 -960 {}
-T {CSB_pulldown} 5 -960.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -962.5 -17.5 -957.5 {name=CSB_pulldown dir=in}
+T {SDI_pulldown} 5 -960.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -962.5 -17.5 -957.5 {name=SDI_pulldown dir=in}
 L 4 230 -260 250 -260 {}
-T {SCK_in} 225 -260.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -262.5 252.5 -257.5 {name=SCK_in dir=out}
+T {CSB_in} 225 -260.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -262.5 252.5 -257.5 {name=CSB_in dir=out}
 L 4 230 -280 250 -280 {}
-T {SCK_zero} 225 -280.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -282.5 252.5 -277.5 {name=SCK_zero dir=out}
+T {CSB_zero} 225 -280.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -282.5 252.5 -277.5 {name=CSB_zero dir=out}
 L 4 230 -300 250 -300 {}
-T {SCK_one} 225 -300.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -302.5 252.5 -297.5 {name=SCK_one dir=out}
+T {CSB_one} 225 -300.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -302.5 252.5 -297.5 {name=CSB_one dir=out}
 L 4 -20 -980 0 -980 {}
-T {SCK_pullup} 5 -980.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -982.5 -17.5 -977.5 {name=SCK_pullup dir=in}
+T {CSB_pullup} 5 -980.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -982.5 -17.5 -977.5 {name=CSB_pullup dir=in}
 L 4 -20 -1000 0 -1000 {}
-T {SCK_pulldown} 5 -1000.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -1002.5 -17.5 -997.5 {name=SCK_pulldown dir=in}
+T {CSB_pulldown} 5 -1000.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -1002.5 -17.5 -997.5 {name=CSB_pulldown dir=in}
 L 4 230 -320 250 -320 {}
-T {clk_in} 225 -320.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -322.5 252.5 -317.5 {name=clk_in dir=out}
+T {SCK_in} 225 -320.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -322.5 252.5 -317.5 {name=SCK_in dir=out}
 L 4 230 -340 250 -340 {}
-T {clk_zero} 225 -340.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -342.5 252.5 -337.5 {name=clk_zero dir=out}
+T {SCK_zero} 225 -340.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -342.5 252.5 -337.5 {name=SCK_zero dir=out}
 L 4 230 -360 250 -360 {}
-T {clk_one} 225 -360.0 0 1 0.25 0.25 {vcenter=true}
-B 5 247.5 -362.5 252.5 -357.5 {name=clk_one dir=out}
+T {SCK_one} 225 -360.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -362.5 252.5 -357.5 {name=SCK_one dir=out}
 L 4 -20 -1020 0 -1020 {}
-T {clk_pullup} 5 -1020.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -1022.5 -17.5 -1017.5 {name=clk_pullup dir=in}
+T {SCK_pullup} 5 -1020.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -1022.5 -17.5 -1017.5 {name=SCK_pullup dir=in}
 L 4 -20 -1040 0 -1040 {}
-T {clk_pulldown} 5 -1040.0 0 0 0.25 0.25 {vcenter=true}
-B 5 -22.5 -1042.5 -17.5 -1037.5 {name=clk_pulldown dir=in}
+T {SCK_pulldown} 5 -1040.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -1042.5 -17.5 -1037.5 {name=SCK_pulldown dir=in}
+L 4 230 -380 250 -380 {}
+T {clk_in} 225 -380.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -382.5 252.5 -377.5 {name=clk_in dir=out}
+L 4 230 -400 250 -400 {}
+T {clk_zero} 225 -400.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -402.5 252.5 -397.5 {name=clk_zero dir=out}
+L 4 230 -420 250 -420 {}
+T {clk_one} 225 -420.0 0 1 0.25 0.25 {vcenter=true}
+B 5 247.5 -422.5 252.5 -417.5 {name=clk_one dir=out}
+L 4 -20 -1060 0 -1060 {}
+T {clk_pullup} 5 -1060.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -1062.5 -17.5 -1057.5 {name=clk_pullup dir=in}
+L 4 -20 -1080 0 -1080 {}
+T {clk_pulldown} 5 -1080.0 0 0 0.25 0.25 {vcenter=true}
+B 5 -22.5 -1082.5 -17.5 -1077.5 {name=clk_pulldown dir=in}

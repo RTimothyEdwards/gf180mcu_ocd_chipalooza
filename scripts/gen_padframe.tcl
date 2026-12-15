@@ -477,9 +477,9 @@ place_pad_right	 pad_vdd3v3_0	gf180mcu_ocd_io__vdd	 pad_16
 place_spacers_right 18
 place_pad_right	 pad_vdd3v3_1	gf180mcu_ocd_io__vdd	 pad_17
 place_spacers_right 19
-place_pad_right	 pad_s1_an_0	gf180mcu_ocd_io__asig_5p0 		 pad_18
+place_pad_right	 pad_s1_an_0	gf180mcu_ocd_io__asig_3p3 		 pad_18
 place_spacers_right 20
-place_pad_right	 pad_s1_an_1	gf180mcu_ocd_io__asig_5p0 		 pad_19
+place_pad_right	 pad_s1_an_1	gf180mcu_ocd_io__asig_3p3 		 pad_19
 place_spacers_right 21
 place_pad_right	 pad_s2_an_0	gf180mcu_ocd_io__asig_5p0 		 pad_20
 place_spacers_right 22
@@ -501,25 +501,25 @@ place_pad_right	 pad_s5_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_28
 place_spacers_right 30
 place_pad_right	 pad_s5_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_29
 place_spacers_right 31
-place_pad_right	 pad_s6_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_30
+place_pad_right	 pad_s6_an_0	gf180mcu_ocd_io__asig_3p3	 	 pad_30
 place_spacers_right 32
 place_pad_right	 pad_s6_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_31
 place_spacers_right 33
 place_pad_right	 pad_vss3v3_1	gf180mcu_ocd_io__vss 	 pad_32
 place_spacers_right 34
-place_pad_right	 pad_s7_an_0 	gf180mcu_ocd_io__asig_5p0	 	 pad_33
+place_pad_right	 pad_s7_an_0 	gf180mcu_ocd_io__asig_3p3	 	 pad_33
 place_spacers_right 35
-place_pad_right	 pad_s7_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_34
+place_pad_right	 pad_s7_an_1	gf180mcu_ocd_io__asig_3p3	 	 pad_34
 place_spacers_right 36
-place_pad_right	 pad_s8_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_35
+place_pad_right	 pad_s8_an_0	gf180mcu_ocd_io__asig_3p3	 	 pad_35
 place_spacers_right 37
 place_pad_right	 pad_vss5v0_1	gf180mcu_ocd_io__dvss	 pad_36
 place_spacers_right 38
-place_pad_right	 pad_s9_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_37
+place_pad_right	 pad_s9_an_0	gf180mcu_ocd_io__asig_3p3	 	 pad_37
 place_spacers_right 39
-place_pad_right	 pad_s9_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_38
+place_pad_right	 pad_s9_an_1	gf180mcu_ocd_io__asig_3p3	 	 pad_38
 place_spacers_right 40
-place_pad_right	 pad_s9_an_2	gf180mcu_ocd_io__asig_5p0	 	 pad_39
+place_pad_right	 pad_s9_an_2	gf180mcu_ocd_io__asig_3p3	 	 pad_39
 place_spacers_right 41 8
 
 # Go back to the bottom left corner
@@ -539,29 +539,29 @@ place_pad_left	 pad_s18_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_76
 place_spacers_left 79
 place_pad_left	 pad_s18_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_75
 place_spacers_left 78
-place_pad_left	 pad_s17_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_74
+place_pad_left	 pad_s17_an_1	gf180mcu_ocd_io__asig_3p3	 	 pad_74
 place_spacers_left 77
-place_pad_left	 pad_s17_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_73
+place_pad_left	 pad_s17_an_0	gf180mcu_ocd_io__asig_3p3	 	 pad_73
 place_spacers_left 76
 place_pad_left	 pad_vss3v3_5	gf180mcu_ocd_io__vss	 pad_72
 place_spacers_left 75
-place_pad_left	 pad_s16_an_1	gf180mcu_ocd_io__asig_5p0		 pad_71
+place_pad_left	 pad_s16_an_1	gf180mcu_IOPadDiff2Single		 pad_71
 place_spacers_left 74
-place_pad_left	 pad_s16_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_70
+place_pad_left	 pad_s16_an_0	gf180mcu_IOPadSingle2Diff	 	 pad_70
 place_spacers_left 73
-place_pad_left	 pad_s15_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_69
+place_pad_left	 pad_s15_an_1	gf180mcu_ocd_io__asig_noesd	 	 pad_69
 place_spacers_left 72
-place_pad_left	 pad_s15_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_68
+place_pad_left	 pad_s15_an_0	gf180mcu_ocd_io__asig_noesd	 	 pad_68
 place_spacers_left 71
 place_pad_left	 pad_vss5v0_5	gf180mcu_ocd_io__dvss 	 pad_67
 place_spacers_left 70
-place_pad_left	 pad_s14_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_66
+place_pad_left	 pad_s14_an_1	gf180mcu_ocd_io__in_c	 	 pad_66
 place_spacers_left 69
-place_pad_left	 pad_s14_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_65
+place_pad_left	 pad_s14_an_0	gf180mcu_ocd_io__asig_3p3	 	 pad_65
 place_spacers_left 68
-place_pad_left	 pad_s13_an_1	gf180mcu_ocd_io__asig_5p0	 	 pad_64
+place_pad_left	 pad_s13_an_1	gf180mcu_ocd_io__asig_noesd	 	 pad_64
 place_spacers_left 67
-place_pad_left	 pad_s13_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_63
+place_pad_left	 pad_s13_an_0	gf180mcu_ocd_io__asig_noesd	 	 pad_63
 place_spacers_left 66
 place_pad_left	 pad_vss5v0_4	gf180mcu_ocd_io__dvss	 pad_62
 place_spacers_left 65
@@ -573,7 +573,7 @@ place_pad_left	 pad_s11_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_59
 place_spacers_left 62
 place_pad_left	 pad_vss3v3_4	gf180mcu_ocd_io__vss 	 pad_58
 place_spacers_left 61
-place_pad_left	 pad_s10_an_2	gf180mcu_ocd_io__asig_5p0	 	 pad_57
+place_pad_left	 pad_s10_an_2	gf180mcu_ocd_io__asig_5p0_minesd	 	 pad_57
 place_spacers_left 60
 place_pad_left	 pad_vss3v3_3	gf180mcu_ocd_io__vss	 pad_56
 place_spacers_left 59
@@ -590,7 +590,7 @@ box move n 5
 place_spacers_top 57 6
 place_pad_top	pad_vss3v3_2	gf180mcu_ocd_io__vss	 pad_54
 place_spacers_top 56
-place_pad_top	 pad_s10_an_0	gf180mcu_ocd_io__asig_5p0	 	 pad_53
+place_pad_top	 pad_s10_an_0	gf180mcu_ocd_io__asig_5p0_minesd	 	 pad_53
 place_spacers_top 55
 place_pad_top	pad_vdd5v0_2	gf180mcu_ocd_io__dvdd	 pad_52
 place_spacers_top 54
@@ -882,11 +882,13 @@ label_left_analog pad_s12_an_1  pad s12_an\[1\]
 label_left_analog pad_s13_an_0  pad s13_an\[0\]
 label_left_analog pad_s13_an_1  pad s13_an\[1\]
 label_left_analog pad_s14_an_0  pad s14_an\[0\]
-label_left_analog pad_s14_an_1  pad s14_an\[1\]
+label_left_signal pad_s14_an_1  Y    s14_an_1_in
+label_left_signal pad_s14_an_1  PU    s14_an_1_pullup
+label_left_signal pad_s14_an_1  PD    s14_an_1_pulldown
 label_left_analog pad_s15_an_0  pad s15_an\[0\]
 label_left_analog pad_s15_an_1  pad s15_an\[1\]
-label_left_analog pad_s16_an_0  pad s16_an\[0\]
-label_left_analog pad_s16_an_1  pad s16_an\[1\]
+# (no padframe labels for pad type gf180mcu_IOPadSingle2Diff)
+# (no padframe labels for pad type gf180mcu_IOPadDiff2Single)
 label_left_analog pad_s17_an_0  pad s17_an\[0\]
 label_left_analog pad_s17_an_1  pad s17_an\[1\]
 label_left_analog pad_s18_an_0  pad s18_an\[0\]
@@ -976,6 +978,7 @@ add_constant_top pad_gpio_9 const_gpio_9
 add_constant_top pad_gpio_10 const_gpio_10
 add_constant_top pad_gpio_11 const_gpio_11
 
+add_constant_left pad_s14_an_1 const_14_1
 
 select top cell
 expand
@@ -1016,6 +1019,8 @@ label_top_signal const_gpio_10 one gpio_10_one
 label_top_signal const_gpio_11 zero gpio_11_zero
 label_top_signal const_gpio_11 one gpio_11_one
 
+label_left_signal const_14_1    zero s14_an_1_zero
+label_left_signal const_14_1    one s14_an_1_one
 
 ## NOTE:  mask_rev has been removed from the padframe and put in
 ## the core instead.

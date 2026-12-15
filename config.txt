@@ -104,24 +104,24 @@ s18_source:	https://github.com/victovats/chipalooza3-ldo-gf180
 #--------------------------------------------------------------------------------------
 # Project	Branch		Commit
 #--------------------------------------------------------------------------------------
-s1_version:	-		-
-s2_version:	-		-
-s3_version:	-		-
-s4_version:	-		-
-s5_version:	-		-
-s6_version:	-		-
-s7_version:	-		-
-s8_version:	-		-
-s9_version:	-		-
+s1_version:	-		dbff389ec78c0f8840867f717c43d796a71b2120
+s2_version:	-		94104edd71d9633ef11d6429c6ede4e0544b664b
+s3_version:	-		60436db165a5a5bc57555ec1edc0f4233b710b2d
+s4_version:	-		1ca83aab8f73ae0d661eb730c394a03c368d213c
+s5_version:	-		85a221001da0a9fb6cf302ae8e7611bee8131d0a
+s6_version:	-		df4dae40bae7d24363aba77e251b641b2da9b6a2
+s7_version:	-		8664c73ac6183b66ce0e1c5e5525511038193484
+s8_version:	-		d4ff755080ff7c33f130a5d56daa076905cc3588
+s9_version:	-		d4ff755080ff7c33f130a5d56daa076905cc3588
 s10_version:	-		-
-s11_version:	-		-
-s12_version:	-		-
-s13_version:	-		-
-s14_version:	-		-
-s15_version:	-		-
-s16_version:	-		-
-s17_version:	-		-
-s18_version:	-		-
+s11_version:	-		464747fa507af01488a8e5959b0c49572c983112
+s12_version:	-		dbff389ec78c0f8840867f717c43d796a71b2120
+s13_version:	-		495a8b057d0a5fda604512045c8e651dc001711d
+s14_version:	-		d3e8817f7fa580bd968fe8f1203c5041982f35b4
+s15_version:	-		467b5720711724bf9fca6090f75dad73cace065e
+s16_version:	-		197fb68cafaa330288b5f25e36e8500603667af7
+s17_version:	-		643894d30226b5a4292c19fdb6bd53a77591ca26
+s18_version:	-		ace0eacdbc9f9623d7483a6deb746e0b0ce40acc
 
 #--------------------------------------------------------------------------------------
 # Project	Author

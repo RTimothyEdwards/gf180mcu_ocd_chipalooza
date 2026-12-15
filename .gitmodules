@@ -7,3 +7,54 @@
 [submodule "dependencies/gf180mcu_ocd_ip__por"]
 	path = dependencies/gf180mcu_ocd_ip__por
 	url = https://github.com/RTimothyEdwards/gf180mcu_ocd_ip__por
+[submodule "dependencies/slot_1"]
+	path = dependencies/slot_1
+	url = https://github.com/sckzor/CMOS_LNA
+[submodule "dependencies/slot_2"]
+	path = dependencies/slot_2
+	url = https://github.com/christoph-weiser/gf180mcu_cw_ip_vref
+[submodule "dependencies/slot_3"]
+	path = dependencies/slot_3
+	url = https://github.com/htfab/hsxo-cpz3
+[submodule "dependencies/slot_4"]
+	path = dependencies/slot_4
+	url = https://github.com/jonahsaunders/gf180mcu_jonah_saunders_ip__bandgap
+[submodule "dependencies/slot_5"]
+	path = dependencies/slot_5
+	url = https://github.com/RTimothyEdwards/gf180mcu_inl_ip__chipalooza
+[submodule "dependencies/slot_6"]
+	path = dependencies/slot_6
+	url = https://github.com/Belal-Elshinnawey/gf180mcu_chipalooza_dac_and_opamp
+[submodule "dependencies/slot_7"]
+	path = dependencies/slot_7
+	url = https://github.com/arjun2000ananth/sar_adc_gf180
+[submodule "dependencies/slot_8"]
+	path = dependencies/slot_8
+	url = https://github.com/harrydshill/CMOS_INA_GF180MCU
+[submodule "dependencies/slot_9"]
+	path = dependencies/slot_9
+	url = https://github.com/harrydshill/CMOS_INA_GF180MCU
+[submodule "dependencies/slot_11"]
+	path = dependencies/slot_11
+	url = https://github.com/EngGhaith/The-Silent-Owl-GF180MCU-WB-LNA-Chipalooza
+[submodule "dependencies/slot_12"]
+	path = dependencies/slot_12
+	url = https://github.com/sckzor/CMOS_LNA
+[submodule "dependencies/slot_13"]
+	path = dependencies/slot_13
+	url = https://github.com/GTIceLab/GF180_Chipalooza
+[submodule "dependencies/slot_14"]
+	path = dependencies/slot_14
+	url = https://github.com/tdextrous/gf180mcu_tjd_ip__rofncppll
+[submodule "dependencies/slot_15"]
+	path = dependencies/slot_15
+	url = https://gitea.osmocom.org/no2/gf180mcu_no2_chipalooza_3__usb_tests
+[submodule "dependencies/slot_16"]
+	path = dependencies/slot_16
+	url = https://github.com/tatzelbrumm/gf180_cm_slot16
+[submodule "dependencies/slot_17"]
+	path = dependencies/slot_17
+	url = https://github.com/bhagwat-rahul/gf180mcud_rahulbhagwat_ip_ldo
+[submodule "dependencies/slot_18"]
+	path = dependencies/slot_18
+	url = https://github.com/victovats/chipalooza3-ldo-gf180
